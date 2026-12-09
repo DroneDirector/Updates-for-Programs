@@ -1,6 +1,15 @@
 # Ledgerly Pro changelog
 
 ## Unreleased
+- PAID stamp: paid invoices and receipts get a green ink stamp that looks like a real rubber stamp, with a thick double border, worn and uneven ink, and the date of payment, slightly tilted. On by default; switch it off under Settings → Templates & branding → Green PAID stamp
+
+## Unreleased
+- Favourites: tap the star on a customer or item to keep it at the top of lists and pickers. There's also a "★ Favourites" filter on Customers
+- Customer notes and tags: give customers your own tags (e.g. "VIP", "Pays late") under Notes & tags, filter the customer list by tag, and search by tag or note
+- Duplicate: a duplicate icon at the top of every invoice and document. It asks "Are you sure you wish to duplicate this invoice?" (Yes / No) and then makes a new draft copy with today's date
+- Badges and Activity log: the filter buttons at the top now show the right names
+
+## Unreleased
 - Updates now come from a new public place (the "Ledgerly Pro" folder of Updates-for-Programs). From this version on, Settings → Updates keeps working as before
 
 ## Unreleased
