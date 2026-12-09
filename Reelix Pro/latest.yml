@@ -1,0 +1,8 @@
+version: 3.11.1
+files:
+  - url: https://github.com/DroneDirector/Updates-for-Programs/releases/download/reelix-pro-latest/Reelix-Pro-Setup-3.11.1.exe
+    sha512: iPmwQjiWJpoYU3aC2zSM/RJVxQXnQuXD1CxoJgKXPfSREJLoN/PhZDU5rTwBWwDoacEMgD4oSea1YwG5+/YWpA==
+    size: 226666292
+path: https://github.com/DroneDirector/Updates-for-Programs/releases/download/reelix-pro-latest/Reelix-Pro-Setup-3.11.1.exe
+sha512: iPmwQjiWJpoYU3aC2zSM/RJVxQXnQuXD1CxoJgKXPfSREJLoN/PhZDU5rTwBWwDoacEMgD4oSea1YwG5+/YWpA==
+releaseDate: '2026-12-09T21:34:04.185Z'
