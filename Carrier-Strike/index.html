@@ -137,12 +137,12 @@
 <body>
 <div id="wrap"><canvas id="game" width="960" height="540"></canvas></div>
 <canvas id="hud" width="960" height="540"></canvas>
-<div id="hint">Left: joystick to fly &nbsp;·&nbsp; Right: GUN / BOMB &nbsp;·&nbsp; R to restart</div>
+<div id="hint" style="display:none">Left: joystick to fly &nbsp;·&nbsp; Right: GUN / BOMB &nbsp;·&nbsp; R to restart</div>
 
-<div id="joyPad"><div id="joyBase"><svg class="joyArrow ju" viewBox="0 0 24 24"><path d="M12 6l6 8H6z"/></svg><svg class="joyArrow jd" viewBox="0 0 24 24"><path d="M12 18l6-8H6z"/></svg><svg class="joyArrow jl" viewBox="0 0 24 24"><path d="M6 12l8-6v12z"/></svg><svg class="joyArrow jr" viewBox="0 0 24 24"><path d="M18 12l-8-6v12z"/></svg><div id="joyKnob"></div></div></div>
+<div id="joyPad" style="display:none"><div id="joyBase"><svg class="joyArrow ju" viewBox="0 0 24 24"><path d="M12 6l6 8H6z"/></svg><svg class="joyArrow jd" viewBox="0 0 24 24"><path d="M12 18l6-8H6z"/></svg><svg class="joyArrow jl" viewBox="0 0 24 24"><path d="M6 12l8-6v12z"/></svg><svg class="joyArrow jr" viewBox="0 0 24 24"><path d="M18 12l-8-6v12z"/></svg><div id="joyKnob"></div></div></div>
 </div>
-<div id="pauseBtn">II</div>
-<div id="clusterRight" class="actionCluster">
+<div id="pauseBtn" style="display:none">II</div>
+<div id="clusterRight" class="actionCluster" style="display:none">
   <div class="actionCircle swCircle" id="bombSw">BOMB<br>TYPE</div>
   <div class="actionCircle gunCircle" id="gunR"><svg viewBox="0 0 24 24"><path d="M3 11h11l2-2h5v2l-2 1.5V14h-3l-1 2H8l-1-2H3z"/><rect x="2" y="17" width="9" height="2" rx="1" opacity=".6"/></svg>GUN</div>
   <div class="actionCircle bombCircle" id="bombR"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="14" rx="5" ry="7.5"/><path d="M9 6.5h6l-1 -3h-4zM5 17l4-1.5M19 17l-4-1.5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>BOMB</div>
@@ -279,7 +279,7 @@
 <script type="text/plain" id="musicPack">{"files":{}}</script>
 <script>
 (function(){
-var V='3.2.1';window.CS_VERSION=V;
+var V='3.2.2';window.CS_VERSION=V;
 function cmp(a,b){var x=String(a).split('.'),y=String(b).split('.');for(var i=0;i<3;i++){var d=(+x[i]||0)-(+y[i]||0);if(d)return d>0?1:-1}return 0}
 function db(){return new Promise(function(res,rej){var r=indexedDB.open('cs_update',1);r.onupgradeneeded=function(){r.result.createObjectStore('kv')};r.onsuccess=function(){res(r.result)};r.onerror=function(){rej(r.error)}})}
 function op(m,k,v){return db().then(function(d){return new Promise(function(res,rej){var t=d.transaction('kv',m==='get'?'readonly':'readwrite'),s=t.objectStore('kv'),q=m==='get'?s.get(k):m==='set'?s.put(v,k):s.delete(k);q.onsuccess=function(){res(q.result)};q.onerror=function(){rej(q.error)}})})}
