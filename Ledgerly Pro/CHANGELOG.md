@@ -1,0 +1,98 @@
+# Ledgerly Pro changelog
+
+## Unreleased
+- Badges (Settings → Badges): a silent page of milestones and good habits. Nothing ever pops up. 37 badges in five groups (Milestones, Good habits, Customers & sales, Time & projects, Craft), each with up to 10 tiers from Bronze to Eternal. Every tier earns points, and the points give your level, from Newcomer to Tycoon. Shows the date each tier was earned and your progress to the next one. Switch them off completely in Settings → Preferences
+- App lock: after Ledgerly Pro has been fully closed (swiped away, closed window or power button) it always asks you to unlock when you open it again. Minimizing doesn't, unless "Also lock when minimized" is switched on (Settings → Security & privacy)
+- Unlock pattern: draw a pattern of dots to unlock (Settings → Security & privacy → Unlock pattern), next to app PIN, password, fingerprint/face (where the device has it) and the device's screen lock. The lock screen lets you switch between them
+
+## Unreleased
+- Customer statements: on any customer, "Customer statement" makes a PDF of every invoice, credit note and payment with a running balance, the open invoices and an aging overview, which you can share, print or e-mail straight to the customer (in their language)
+- Bank import: choose a CSV or CAMT.053 file from your net bank, and Ledgerly Pro matches the payments in to invoices and payment links (by number, amount and name) and the payments out to supplier bills. Check the matches and record them all in one tap
+- Activity log: every created, changed, sent, paid or deleted invoice, customer, expense and setting is logged with who did it and when. Synced with shared companies, and found in the menu and under Settings
+- Automatic payment reminders (Settings → Automatic payment reminders, off by default): new optional friendly note a few days before the due date, and firmer wording each time ("Reminder", "2nd reminder", "Final notice")
+- Menu: Sales, Invoices, Pay links, Payments, Bank, Recurring, Billing, Expenses and Reports now stand together in both the side bar and the pull-out menu, and Settings is at the very bottom of the side bar
+- On tablets and PC the pull-out menu opens only from the ☰ in the side bar, not from the button next to your company name
+- Expense: the camera no longer opens by itself; it opens only when you tap "Take photo"
+- Print: a Print button under Reports and in the Export menu of every document opens your printer dialog
+- Home chart: tap a bar (or its label) to see received, spent and result for that period
+- Home chart: choose daily, weekly, monthly, every 2–5 months or yearly next to the chart title; the bars and totals change accordingly
+- Home: the number cards line up with equal heights, and Received and Spent show how many payments and expenses
+- "Item" shortcut on the Home screen: add a product or service to your price list in one tap
+- Power button on the Home screen: asks "Are you sure?" and then closes Ledgerly Pro completely
+- After installing an update the old app is closed fully, so "Open" starts the new version
+- Full screen on phones and tablets: the Android bars are hidden; swipe from the top or bottom to see them, tap the app to hide them again (Settings → Preferences)
+- Text drawn on the background now follows the theme: white in dark mode, dark in light mode
+- 20 new professional designs (24 in total): Corporate, Elegant, Swiss, Bold, Studio, Ledger, Nordic, Heritage, Fresh, Consultant, Architect, Monochrome, Banner, Premium, Tech, Boutique, Slate, Folio, Horizon and Signature — all on white and ink-friendly
+- Every design works for invoices, quotes, proposals, credit notes, sales receipts and purchase orders, with the right headline amount for each (amount due, credit amount, order total, amount paid); credit notes show the original invoice
+- Preview the designs as invoice, quote, credit note, receipt or purchase order in Settings → Templates
+- Side menu with every part of the app: Customers, Items, Quotes, Invoices, Sales receipts, Payment links, Payments received, Recurring invoices, Credit notes, Expenses, Time tracking, Projects, Reports, Advanced billing and Settings
+- Users: invite your accountant or colleagues by e-mail with a role (Admin, Accountant, Staff, View only) — the company stays end-to-end encrypted and appears in their own company list
+- Time tracking: start/stop timer, log hours, hourly rates, and bill unbilled time to customers with one tap
+- Sales receipts for sales paid on the spot
+- Payment links: ask for money without an invoice, with MobilePay, PayPal and bank links and QR codes
+- Online payment on invoices: MobilePay and PayPal QR codes and links on the PDF and in e-mails, plus a bank-transfer QR for EUR invoices
+- Payments received: every payment in one list, per year
+- Advanced billing: subscription plans, progress invoices for big jobs, and customer credit from credit notes
+- Activation page in Settings (product key; placeholder until the licence server is ready)
+- Shortcuts in the left navigation bar on tablets and PC: Invoices, Time, Pay links, Payments, Projects, Items, Recurring, Reports, Billing
+- Easier-to-read buttons: white text on blue
+- Settings: Usage stats, Preferences (date format, opening screen, image upload resolution), Taxes (your own tax rates), PDF template options (logo, text size, paper size, footer, signature line, payment QR codes)
+
+## Batch 5
+- Now called Ledgerly Pro, by Pixel Norma
+- Several companies: keep up to 10 companies in one account, each with its own customers, invoices, expenses, settings and logo; switch in Settings → Companies or with the company button on the Home screen
+- Projects / jobs: group quotes, invoices, expenses and trips per job and see invoiced, costs, profit and budget
+- Mileage log: trips with distance, purpose and rate per km; counts as a cost in reports and can be billed to customers
+- Send invoices, quotes and reminders straight from the app with your own e-mail account (Gmail, Outlook, iCloud, your web host…)
+- "Seen" status: see when the customer has opened the e-mail
+- Optional automatic payment reminders by e-mail, with optional reminder fee and late interest
+- Multiple currencies on documents, with today's exchange rate fetched automatically; reports and tax use your own currency
+- Stock: track stock on products, adjust it, and get low-stock warnings on the Home screen
+- Suppliers, purchase orders and supplier bills: send orders, turn them into bills when the goods arrive, track due dates and mark bills paid
+- Cash-flow forecast for the next 13 weeks from open invoices, recurring invoices and unpaid bills
+- Year-end pack: one zip with the year's report, every document as PDF, spreadsheets and all receipt photos for your accountant
+- Custom fields on customers and documents, optionally printed on the PDF
+- Export documents as PDF, PNG, JPEG, e-invoice (Peppol BIS 3.0 UBL XML) or CSV
+- Home-screen widget on the phone: outstanding, overdue and bills to pay, plus Scan receipt and New invoice buttons
+- Every delete asks "Are you sure?" and needs your password
+- App lock: your own app PIN, fingerprint or face (only where the device has it) and the device's screen lock; 5 wrong PINs signs you out
+- Receipt photos and your logo are now encrypted on the device too
+- Optional: delete temporary PDFs and exports after an hour and when you sign out
+- Cloud space per account: see how much you use in Settings → Account & cloud; when an account is full, data still syncs and new receipt photos stay on the device
+- Ledgerly Cloud keeps your devices in step automatically while the app is open
+
+## Earlier
+- Ledgerly for Windows: the same app on your PC — same screens, invoices, reports, languages and encryption; sign in with Ledgerly Cloud to work on the same data as your phone
+- Windows: save, print and e-mail PDFs, file dialogs for backups, exports, logo and receipt images, and in-app updates via the Windows installer
+- Phone and PC now share one code base, so new features come to both
+- Reports: MVG return (output and input MVG, amount to pay or get back), profit & loss by category with month-by-month chart, cash in/out, unpaid invoices by age and customer, sales by customer
+- Periods: this/last month, this/last MVG period (2 months by default, adjustable), quarter, this/last year or any dates
+- Send reports to your accountant as a PDF or spreadsheet (CSV)
+- The app in Danish and Faroese (Settings → App language; follows the phone by default)
+- Invoices, quotes, proposals and credit notes in English, Danish or Faroese — set a default and choose per customer
+- Much smaller app: the receipt-reading model is now downloaded once by Google Play services instead of being packed into the app
+- New Expenses tab: log every expense with supplier, date, amount, MVG, payment method and category; filter by month or year and category
+- Receipt photos: take a photo or pick from the gallery, several per expense, encrypted and synced
+- Receipt scanning: the app reads the supplier, date, total and MVG from the photo, right on the phone
+- Your own expense categories
+- Products & services: save what you sell with price, unit and tax, add it to any document with one tap, or save a new line as a product
+- Recurring invoices: weekly, monthly, quarterly, half-yearly or yearly, as drafts or ready to send; "Make recurring" on any invoice; "Create one now"
+- Deposits: request a deposit on a quote or proposal; it's subtracted automatically from the final invoice
+- Payment reminders: notifications before the due date and when overdue, plus a one-tap reminder e-mail with your own text
+- Overview now shows money spent and the result for the year, and received vs spent per month
+- Stays exactly where you were when you switch apps, rotate, or use split screen — no reload, no sign-out; unsaved edits are kept
+- Split-screen and pop-up window support
+- Forgot password: answer one of 3 security questions (chosen when creating the account) and set a new password in the app; works offline for phone-only accounts and on a new phone through Ledgerly Cloud
+- Optional two-step verification for Ledgerly Cloud with an authenticator app (Google Authenticator, Microsoft Authenticator, Authy…)
+- Ledgerly Cloud sign-up no longer needs a confirmation e-mail
+- First version of Ledgerly: invoices, quotes, proposals and credit notes with your company logo
+- Four professional PDF templates (Classic, Modern, Minimal, Executive) on white backgrounds, with seven accent colours
+- Customers: add once, pick on any document; history and outstanding balance per customer
+- Payments: record full or partial payments; overdue and partly-paid tracking; PAID stamp on settled invoices
+- Tax (MVG) per line with 0 / 12.5 / 25 % or a custom rate; line and document discounts; tax summary per rate
+- Send by e-mail with your own subject and message text, print, or share the PDF
+- Account with encrypted storage (AES-256); optional Ledgerly Cloud with end-to-end encrypted sync
+- App lock with fingerprint, face or phone PIN; hide amounts; block screenshots
+- Encrypted backup files to Google Drive, OneDrive, Dropbox or the phone; full restore; CSV and PDF export
+- In-app updates with delta patching: only the changed bytes are downloaded, rebuilt and checksum-verified on the phone (falls back to the full download)
+- Light and dark mode; tablet layout with a side navigation rail
