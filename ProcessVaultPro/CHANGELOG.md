@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 1.0.91 (2026-12-10)
+- **Photos and videos show real thumbnails** in Storage (What kind of files → Photos / Videos, and inside opened folders) — for practically every format: Windows' own pictures (JPEG, PNG, HEIC, RAW/DNG with codecs, MP4, MOV…), and the built-in video helper for the rest (MKV, AVI, WebM, BRAW…).
+- **Tap one for a pop-up preview** — not full screen, the picture blurred behind it, X in the top right to close. Videos play right there (streamed from the PC). Delete from the pop-up asks "Are you sure?" first, just like deleting from the list.
+
 ## 1.0.90 (2026-12-10)
 - **Force delete for protected items** (Storage and Biggest folders): tap the lock → Force delete → your PIN, pattern or fingerprint → "Are you absolutely sure you want to do this?" Yes / No. It goes to the Recycle Bin when Windows allows, and the real reason shows if Windows refuses. Never deletable at all: a whole drive, the Windows, Program Files and Users folders themselves, Windows' core folders (System32, WinSxS…), boot files and Process Vault Pro itself.
 

@@ -1,8 +1,8 @@
 {
   "app": "Process Vault Pro",
-  "version": "1.0.90",
+  "version": "1.0.91",
   "date": "2026-12-10",
-  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.90/ProcessVaultPro-1.0.90.apk",
-  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.90/ProcessVaultPro-Setup-1.0.90.exe",
-  "notes": "- **Force delete for protected items** (Storage and Biggest folders): tap the lock \u2192 Force delete \u2192 your PIN, pattern or fingerprint \u2192 \"Are you absolutely sure you want to do this?\" Yes / No. It goes to the Recycle Bin when Windows allows, and the real reason shows if Windows refuses. Never deletable at all: a whole drive, the Windows, Program Files and Users folders themselves, Windows' core folders (System32, WinSxS\u2026), boot files and Process Vault Pro itself."
+  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.91/ProcessVaultPro-1.0.91.apk",
+  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.91/ProcessVaultPro-Setup-1.0.91.exe",
+  "notes": "- **Photos and videos show real thumbnails** in Storage (What kind of files \u2192 Photos / Videos, and inside opened folders) \u2014 for practically every format: Windows' own pictures (JPEG, PNG, HEIC, RAW/DNG with codecs, MP4, MOV\u2026), and the built-in video helper for the rest (MKV, AVI, WebM, BRAW\u2026).\n- **Tap one for a pop-up preview** \u2014 not full screen, the picture blurred behind it, X in the top right to close. Videos play right there (streamed from the PC). Delete from the pop-up asks \"Are you sure?\" first, just like deleting from the list."
 }
