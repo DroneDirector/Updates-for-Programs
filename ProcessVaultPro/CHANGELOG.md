@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+## 1.0.68 (2026-12-10)
+- **Update check on the Updates page:** shows where updates come from and, after each check, "✓ Update check works" with the time and the newest version online (or "✗ Update check failed").
+
 ## 1.0.67 (2026-12-10)
 - **Updates come from the public Updates-for-Programs repo** (the source code stays private), so updating from inside the apps works again.
 
