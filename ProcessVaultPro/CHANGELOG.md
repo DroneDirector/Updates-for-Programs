@@ -2,6 +2,23 @@
 
 ## Unreleased
 
+## 1.0.106 (2026-12-10)
+- **Panic button** at the top of Tools: one tap locks the PC, mutes it and turns the screen off.
+- **Routines**: several actions in one tap (lock, volume, open programs or pages, game mode, power plan, wait, sleep…), with ready-made examples. If the PC is off, a routine wakes it first and runs as soon as it's on.
+- **Scheduled actions**: shut down, sleep, restart or run a routine at a set time, once or on chosen days. They run on the PC's own clock.
+- **Mouse & keyboard**: a trackpad with left, middle and right buttons (hold to drag), a scroll strip, typing and shortcut keys, without opening the remote screen.
+- **Update all programs**: finds newer versions of your programs (winget) and updates one or all, with progress.
+- **Watchdog** (off until you turn it on): starts a chosen program again if it closes or crashes, and tells your phone.
+- **PC notifications on the phone** (on/off switch, off by default).
+- **Activity log**: what was done on the PC, by which device, and when.
+- **Search the whole PC** right in File Explorer.
+- **Duplicate finder** in Storage: finds identical files and lets you delete the extra copies.
+- **Send to PC**: share photos, videos or files from any app to the PC's Downloads.
+- **Quick Settings tiles**: Wake PC and Lock PC, next to Remote screen.
+- **Home-screen widget**: CPU, memory and GPU use, a Lock button and refresh.
+- **Game mode** now also pauses Windows Update while you play.
+
+
 ## 1.0.104 (2026-12-10)
 - **Rename a PC** (⋮ on its card → Rename): changes only the name shown in the app on this phone; the PC keeps its Windows name, and the name you chose stays even when the PC reports its own.
 
