@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## 1.0.103 (2026-12-10)
+- **PIN pad comes alive:** every key dips and springs back, lights up, and sends rings out across the pad like a stone dropped in water; the PIN dots pop in with a glow.
+- **Pattern lock in neon:** the line you draw glows like a neon tube (soft halo, coloured tube, white-hot core) and gently shimmers; the dots you've touched light up.
+- **Tools keep the same size in every direction:** on a phone each tool is the size it has upright (two side by side), so turning the phone sideways shows more of them at once; the same on tablets.
+- **Power button** (top right, next to the gear): closes the app completely (force close, background watching included). It asks "Close Process Vault Pro?" Yes / No, with "Never ask me again" — Settings → Ask before closing the app turns the question back on.
+
 ## 1.0.99 (2026-12-10)
 - **Tools on phones:** two side by side only when the phone is upright; sideways it stays as before.
 - **Settings → Security → Lock folders:** when on, your PIN, pattern or fingerprint is asked every time you open a folder on the PC (File Explorer, Storage). Off: folders open without asking.

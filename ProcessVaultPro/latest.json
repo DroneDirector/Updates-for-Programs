@@ -1,8 +1,8 @@
 {
   "app": "Process Vault Pro",
-  "version": "1.0.99",
+  "version": "1.0.103",
   "date": "2026-12-10",
-  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.99/ProcessVaultPro-1.0.99.apk",
-  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.99/ProcessVaultPro-Setup-1.0.99.exe",
-  "notes": "- **Tools on phones:** two side by side only when the phone is upright; sideways it stays as before.\n- **Settings \u2192 Security \u2192 Lock folders:** when on, your PIN, pattern or fingerprint is asked every time you open a folder on the PC (File Explorer, Storage). Off: folders open without asking.\n- **Settings \u2192 Security \u2192 Ask before deleting files:** when on (default), deleting asks \"Are you sure?\" and then your security; off: only \"Are you sure?\". Windows' own files are always locked either way \u2014 they can only go through Force delete, which always asks for your security and \"Are you absolutely sure?\". Turning either setting off asks for your security first."
+  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.103/ProcessVaultPro-1.0.103.apk",
+  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.103/ProcessVaultPro-Setup-1.0.103.exe",
+  "notes": "- **PIN pad comes alive:** every key dips and springs back, lights up, and sends rings out across the pad like a stone dropped in water; the PIN dots pop in with a glow.\n- **Pattern lock in neon:** the line you draw glows like a neon tube (soft halo, coloured tube, white-hot core) and gently shimmers; the dots you've touched light up.\n- **Tools keep the same size in every direction:** on a phone each tool is the size it has upright (two side by side), so turning the phone sideways shows more of them at once; the same on tablets.\n- **Power button** (top right, next to the gear): closes the app completely (force close, background watching included). It asks \"Close Process Vault Pro?\" Yes / No, with \"Never ask me again\" \u2014 Settings \u2192 Ask before closing the app turns the question back on."
 }
