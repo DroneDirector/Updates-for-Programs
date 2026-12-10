@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+## 1.0.97 (2026-12-10)
+- **File Explorer → View, Sort and Group by**, like Windows Explorer: Extra large / Large / Medium / Small icons, Tiles, List or Details (a table with name, date changed, type and size); sort by name, date, type or size, either way round; group by date (Today, Yesterday, Earlier this week…), type, size (Tiny … Huge) or first letter. Your choice is remembered.
+
 ## 1.0.96 (2026-12-10)
 - **File Explorer, full version:** a toolbar (This PC, Up, Refresh, Upload, New folder, Pin, Grid/List), a path bar you can tap to jump back, and a start page with pinned and recent folders.
   - **Upload** files from the phone into the open folder, and **download** one or many to the phone — with percentages.

@@ -1,8 +1,8 @@
 {
   "app": "Process Vault Pro",
-  "version": "1.0.96",
+  "version": "1.0.97",
   "date": "2026-12-10",
-  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.96/ProcessVaultPro-1.0.96.apk",
-  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.96/ProcessVaultPro-Setup-1.0.96.exe",
-  "notes": "- **File Explorer, full version:** a toolbar (This PC, Up, Refresh, Upload, New folder, Pin, Grid/List), a path bar you can tap to jump back, and a start page with pinned and recent folders.\n  - **Upload** files from the phone into the open folder, and **download** one or many to the phone \u2014 with percentages.\n  - **Long-press to select several:** Download, Copy, Cut, Duplicate, Zip, Delete (asks first); **Paste here** in any folder to copy or move them.\n  - **Every item's \u22ee menu:** Open / View / Play, Download, Open on the PC, Rename, Duplicate, Copy, Cut, Zip or Unzip, Copy path, Properties (size with everything inside, dates, read-only), Pin, Delete.\n  - Windows' own and protected folders stay protected: nothing is written into or moved out of them."
+  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.97/ProcessVaultPro-1.0.97.apk",
+  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.97/ProcessVaultPro-Setup-1.0.97.exe",
+  "notes": "- **File Explorer \u2192 View, Sort and Group by**, like Windows Explorer: Extra large / Large / Medium / Small icons, Tiles, List or Details (a table with name, date changed, type and size); sort by name, date, type or size, either way round; group by date (Today, Yesterday, Earlier this week\u2026), type, size (Tiny \u2026 Huge) or first letter. Your choice is remembered."
 }
