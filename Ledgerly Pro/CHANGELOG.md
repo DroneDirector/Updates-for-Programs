@@ -1,6 +1,10 @@
 # Ledgerly Pro changelog
 
 ## Unreleased
+- Expenses: 60 standard expense categories, the same ones the big invoicing and bookkeeping programs use: goods for resale, freight, IT and hardware, utilities, cleaning, flights, hotels, parking, car lease, salaries, pension, accounting, legal fees, licences, payment fees, depreciation and more. A "Find a category" box helps you pick quickly. Existing companies get the new categories added automatically, and their own categories are kept
+- Customers: under each customer in the list, "Earned in total" shows how much that customer has paid you, all time
+
+## Unreleased
 - Profit by customer and project (Reports → Profit by customer): income minus expenses, mileage and your own time per customer or per project, with margin and what each hour actually earned. Enter your hourly cost to count your time
 - Period lock (Settings → Period lock, or "Reported? Lock everything up to …" under the VAT report): once a period is reported, nothing dated in it can be created, changed or deleted. Payments dated later, e-mails and signatures still work. Locking and unlocking ask for your password
 - Customer signature: on any quote, proposal or invoice, tap "Customer signs on this device", hand over the phone and let the customer sign with a finger. The signature, name and date go on the PDF, and a quote can be marked accepted at the same time
