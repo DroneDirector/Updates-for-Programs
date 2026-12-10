@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 1.0.87 (2026-12-10)
+- **Storage → Biggest folders:** tap any folder to open what's inside right below (go into subfolders, Up, Close). Deleting always asks "Are you sure?" and then your PIN, pattern or fingerprint. Windows' own files can't be deleted; only its throw-away parts (temp files, logs, crash dumps, old update downloads) can, after the same check.
+- **Storage → What kind of files:** tap a kind (Photos, Videos, Archives, Temporary & logs…) to open its files right below, biggest first, each with delete and a progress bar. Only files that are safe to delete are listed — nothing that belongs to Windows, installed programs, or hidden/system files.
+
 ## 1.0.85 (2026-12-10)
 - **Recycle Bin** (in Tools and at the top of Storage): everything in it with size, where it came from and when it was deleted. Restore or delete for good — one at a time, or tick several (or all). Deleting for good asks first: "Are you sure you want to delete these selected items? They cannot be recovered."
 - **Deleting and uninstalling show a progress bar** under each item (an estimate from its size, since Windows doesn't report how far it is) in Storage, the drive report and Programs and Features. When it's done the item comes off the list by itself.
