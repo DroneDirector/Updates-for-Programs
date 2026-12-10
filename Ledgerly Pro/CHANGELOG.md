@@ -1,6 +1,10 @@
 # Ledgerly Pro changelog
 
 ## Unreleased
+- Updates: a new "Test connection" button (Settings → Updates) checks step by step that the device can find the update server, download and read the update information, and reach the update file, and shows ✓ or ✗ with the reason for each step
+- Updates: when checking fails, the app now says exactly why (update server not found, no answer, secure connection failed, update information missing or unreadable) instead of "Try again when you're online"
+
+## Unreleased
 - Statistics (side bar and menu, next to Reports): curves and charts for income, expenses and profit per month, profit over time, money received against invoiced, and how customers pay (on time or late, days to get paid, overdue now and over time). Also each customer's payment habits, which weekday customers pay, top customers, new customers, invoices per month, quotes won, where the money goes, and time tracked. Tap any curve to see that month's numbers. Choose 3 months, 6 months, 12 months, 2 years or all time
 - Thank-you e-mail (Settings → E-mail, off by default): when an invoice is paid in full, the customer automatically gets a thank-you with the paid invoice, carrying the PAID stamp, attached
 - Search: the search field is now coloured like the rest of the app, with bright, easy-to-read text
