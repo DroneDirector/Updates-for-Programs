@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+## 1.0.88 (2026-12-10)
+- **What kind of files:** tapping a kind now drops its files down right under it, inside the chart's list (tap again to close), with the same delete and progress bar.
+
 ## 1.0.87 (2026-12-10)
 - **Storage → Biggest folders:** tap any folder to open what's inside right below (go into subfolders, Up, Close). Deleting always asks "Are you sure?" and then your PIN, pattern or fingerprint. Windows' own files can't be deleted; only its throw-away parts (temp files, logs, crash dumps, old update downloads) can, after the same check.
 - **Storage → What kind of files:** tap a kind (Photos, Videos, Archives, Temporary & logs…) to open its files right below, biggest first, each with delete and a progress bar. Only files that are safe to delete are listed — nothing that belongs to Windows, installed programs, or hidden/system files.

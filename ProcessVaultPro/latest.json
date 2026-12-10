@@ -1,8 +1,8 @@
 {
   "app": "Process Vault Pro",
-  "version": "1.0.87",
+  "version": "1.0.88",
   "date": "2026-12-10",
-  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.87/ProcessVaultPro-1.0.87.apk",
-  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.87/ProcessVaultPro-Setup-1.0.87.exe",
-  "notes": "- **Storage \u2192 Biggest folders:** tap any folder to open what's inside right below (go into subfolders, Up, Close). Deleting always asks \"Are you sure?\" and then your PIN, pattern or fingerprint. Windows' own files can't be deleted; only its throw-away parts (temp files, logs, crash dumps, old update downloads) can, after the same check.\n- **Storage \u2192 What kind of files:** tap a kind (Photos, Videos, Archives, Temporary & logs\u2026) to open its files right below, biggest first, each with delete and a progress bar. Only files that are safe to delete are listed \u2014 nothing that belongs to Windows, installed programs, or hidden/system files."
+  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.88/ProcessVaultPro-1.0.88.apk",
+  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.88/ProcessVaultPro-Setup-1.0.88.exe",
+  "notes": "- **What kind of files:** tapping a kind now drops its files down right under it, inside the chart's list (tap again to close), with the same delete and progress bar."
 }
