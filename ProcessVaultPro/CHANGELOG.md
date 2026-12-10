@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 1.0.85 (2026-12-10)
+- **Recycle Bin** (in Tools and at the top of Storage): everything in it with size, where it came from and when it was deleted. Restore or delete for good — one at a time, or tick several (or all). Deleting for good asks first: "Are you sure you want to delete these selected items? They cannot be recovered."
+- **Deleting and uninstalling show a progress bar** under each item (an estimate from its size, since Windows doesn't report how far it is) in Storage, the drive report and Programs and Features. When it's done the item comes off the list by itself.
+
 ## 1.0.82 (2026-12-10)
 
 ## 1.0.81 (2026-12-10)
