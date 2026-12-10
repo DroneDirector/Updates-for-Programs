@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+## 1.0.73 (2026-12-10)
+- **Sources → a window now goes full screen on the PC:** the program you pick is brought in front of everything and maximised; a full-screen game or video in front of it (e.g. Airport Dynasty Pro) is minimised. Works in picture mode too.
+
 ## 1.0.72 (2026-12-10)
 - **Remote screen → Sources** (was "All"): pick all screens, one screen, or **one program's window** — it fills the phone, follows the window when it moves or is resized, and a minimised window is opened first.
 - **Renders** (new tool): Blender, RealityScan, RealityCapture, DaVinci Resolve, Media Encoder, Premiere, After Effects, HandBrake, Lightroom, Unreal, Houdini, Cinema 4D and FFmpeg with live percentage, time left, how hard they work and a live picture of their window. "Tell me when it's done", and sleep or shut the PC down when it's done.
