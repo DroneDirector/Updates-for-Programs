@@ -2,6 +2,16 @@
 
 ## Unreleased
 
+## 1.0.72 (2026-12-10)
+- **Remote screen → Sources** (was "All"): pick all screens, one screen, or **one program's window** — it fills the phone, follows the window when it moves or is resized, and a minimised window is opened first.
+- **Renders** (new tool): Blender, RealityScan, RealityCapture, DaVinci Resolve, Media Encoder, Premiere, After Effects, HandBrake, Lightroom, Unreal, Houdini, Cinema 4D and FFmpeg with live percentage, time left, how hard they work and a live picture of their window. "Tell me when it's done", and sleep or shut the PC down when it's done.
+- **Health alerts** (new tool): too hot (your own CPU/GPU limits), disk nearly full, a disk Windows says is failing, crashes, and an optional morning report (on-time, crashes, temperature, free space, restart needed).
+- **Wake the PC every day** at a set time (or Monday–Friday only): Tools → Timers.
+- **Files:** sending shows percentage and MB, and goes into the folder you have open (never into Windows' own folders); downloading to the phone shows percentage too.
+- **Windows Update:** pause for 1 or 5 weeks and turn back on; install shows its percentage.
+- **Home-screen widget** shows CPU and GPU temperature.
+- **Keys bar:** Blender keys (render, edit mode, move/rotate/scale, add, numpad views, play…).
+
 ## 1.0.70 (2026-12-10)
 - **Updating shows its progress:** a percentage, MB downloaded of the total and the file name (e.g. ProcessVaultPro-1.0.69.apk), then each step: downloaded, installer opened, and which installer was sent to each PC and what the PC answered.
 - "Update now" in the pop-up opens the Updates page so you can follow along.
