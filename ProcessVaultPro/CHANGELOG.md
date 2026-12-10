@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+## 1.0.92 (2026-12-10)
+- **Recycle Bin in What kind of files:** shows whether it's empty or how much is in it; tap it to drop down its items and restore or delete them for good (one or several), right there.
+
 ## 1.0.91 (2026-12-10)
 - **Photos and videos show real thumbnails** in Storage (What kind of files → Photos / Videos, and inside opened folders) — for practically every format: Windows' own pictures (JPEG, PNG, HEIC, RAW/DNG with codecs, MP4, MOV…), and the built-in video helper for the rest (MKV, AVI, WebM, BRAW…).
 - **Tap one for a pop-up preview** — not full screen, the picture blurred behind it, X in the top right to close. Videos play right there (streamed from the PC). Delete from the pop-up asks "Are you sure?" first, just like deleting from the list.

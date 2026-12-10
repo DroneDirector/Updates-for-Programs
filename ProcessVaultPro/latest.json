@@ -1,8 +1,8 @@
 {
   "app": "Process Vault Pro",
-  "version": "1.0.91",
+  "version": "1.0.92",
   "date": "2026-12-10",
-  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.91/ProcessVaultPro-1.0.91.apk",
-  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.91/ProcessVaultPro-Setup-1.0.91.exe",
-  "notes": "- **Photos and videos show real thumbnails** in Storage (What kind of files \u2192 Photos / Videos, and inside opened folders) \u2014 for practically every format: Windows' own pictures (JPEG, PNG, HEIC, RAW/DNG with codecs, MP4, MOV\u2026), and the built-in video helper for the rest (MKV, AVI, WebM, BRAW\u2026).\n- **Tap one for a pop-up preview** \u2014 not full screen, the picture blurred behind it, X in the top right to close. Videos play right there (streamed from the PC). Delete from the pop-up asks \"Are you sure?\" first, just like deleting from the list."
+  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.92/ProcessVaultPro-1.0.92.apk",
+  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.92/ProcessVaultPro-Setup-1.0.92.exe",
+  "notes": "- **Recycle Bin in What kind of files:** shows whether it's empty or how much is in it; tap it to drop down its items and restore or delete them for good (one or several), right there."
 }
