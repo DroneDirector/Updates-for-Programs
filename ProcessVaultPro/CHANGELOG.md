@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+## 1.0.108 (2026-12-10)
+- **Google Play version**: every release now also comes as an App Bundle for Google Play. That version is updated by Google Play itself (a download bar, then “Restart to update”; important updates open Play's “Update now” screen). The phone app you install yourself keeps updating as before.
+
 ## 1.0.106 (2026-12-10)
 - **Panic button** at the top of Tools: one tap locks the PC, mutes it and turns the screen off.
 - **Routines**: several actions in one tap (lock, volume, open programs or pages, game mode, power plan, wait, sleep…), with ready-made examples. If the PC is off, a routine wakes it first and runs as soon as it's on.

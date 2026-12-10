@@ -1,8 +1,8 @@
 {
   "app": "Process Vault Pro",
-  "version": "1.0.106",
+  "version": "1.0.108",
   "date": "2026-12-10",
-  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.106/ProcessVaultPro-1.0.106.apk",
-  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.106/ProcessVaultPro-Setup-1.0.106.exe",
-  "notes": "- **Panic button** at the top of Tools: one tap locks the PC, mutes it and turns the screen off.\n- **Routines**: several actions in one tap (lock, volume, open programs or pages, game mode, power plan, wait, sleep\u2026), with ready-made examples. If the PC is off, a routine wakes it first and runs as soon as it's on.\n- **Scheduled actions**: shut down, sleep, restart or run a routine at a set time, once or on chosen days. They run on the PC's own clock.\n- **Mouse & keyboard**: a trackpad with left, middle and right buttons (hold to drag), a scroll strip, typing and shortcut keys, without opening the remote screen.\n- **Update all programs**: finds newer versions of your programs (winget) and updates one or all, with progress.\n- **Watchdog** (off until you turn it on): starts a chosen program again if it closes or crashes, and tells your phone.\n- **PC notifications on the phone** (on/off switch, off by default).\n- **Activity log**: what was done on the PC, by which device, and when.\n- **Search the whole PC** right in File Explorer.\n- **Duplicate finder** in Storage: finds identical files and lets you delete the extra copies.\n- **Send to PC**: share photos, videos or files from any app to the PC's Downloads.\n- **Quick Settings tiles**: Wake PC and Lock PC, next to Remote screen.\n- **Home-screen widget**: CPU, memory and GPU use, a Lock button and refresh.\n- **Game mode** now also pauses Windows Update while you play."
+  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.108/ProcessVaultPro-1.0.108.apk",
+  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.108/ProcessVaultPro-Setup-1.0.108.exe",
+  "notes": "- **Google Play version**: every release now also comes as an App Bundle for Google Play. That version is updated by Google Play itself (a download bar, then \u201cRestart to update\u201d; important updates open Play's \u201cUpdate now\u201d screen). The phone app you install yourself keeps updating as before."
 }
