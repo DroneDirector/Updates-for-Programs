@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+## 1.0.90 (2026-12-10)
+- **Force delete for protected items** (Storage and Biggest folders): tap the lock → Force delete → your PIN, pattern or fingerprint → "Are you absolutely sure you want to do this?" Yes / No. It goes to the Recycle Bin when Windows allows, and the real reason shows if Windows refuses. Never deletable at all: a whole drive, the Windows, Program Files and Users folders themselves, Windows' core folders (System32, WinSxS…), boot files and Process Vault Pro itself.
+
 ## 1.0.89 (2026-12-10)
 - **Biggest folders:** tapping a folder (Users, for example) drops what's inside down right under it, with the same delete, security check and progress bars.
 - **When a delete or uninstall fails, the real reason shows under the item**, in plain words: which program has the file open, read-only, owned by Windows (TrustedInstaller/SYSTEM), no permission, already gone, path too long, drive full or not ready, damaged on disk, or the uninstaller's own reason. It stays until you tap OK.

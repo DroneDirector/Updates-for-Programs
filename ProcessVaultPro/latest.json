@@ -1,8 +1,8 @@
 {
   "app": "Process Vault Pro",
-  "version": "1.0.89",
+  "version": "1.0.90",
   "date": "2026-12-10",
-  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.89/ProcessVaultPro-1.0.89.apk",
-  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.89/ProcessVaultPro-Setup-1.0.89.exe",
-  "notes": "- **Biggest folders:** tapping a folder (Users, for example) drops what's inside down right under it, with the same delete, security check and progress bars.\n- **When a delete or uninstall fails, the real reason shows under the item**, in plain words: which program has the file open, read-only, owned by Windows (TrustedInstaller/SYSTEM), no permission, already gone, path too long, drive full or not ready, damaged on disk, or the uninstaller's own reason. It stays until you tap OK."
+  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.90/ProcessVaultPro-1.0.90.apk",
+  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.90/ProcessVaultPro-Setup-1.0.90.exe",
+  "notes": "- **Force delete for protected items** (Storage and Biggest folders): tap the lock \u2192 Force delete \u2192 your PIN, pattern or fingerprint \u2192 \"Are you absolutely sure you want to do this?\" Yes / No. It goes to the Recycle Bin when Windows allows, and the real reason shows if Windows refuses. Never deletable at all: a whole drive, the Windows, Program Files and Users folders themselves, Windows' core folders (System32, WinSxS\u2026), boot files and Process Vault Pro itself."
 }
