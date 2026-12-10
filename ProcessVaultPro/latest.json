@@ -1,8 +1,8 @@
 {
   "app": "Process Vault Pro",
-  "version": "1.0.103",
+  "version": "1.0.104",
   "date": "2026-12-10",
-  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.103/ProcessVaultPro-1.0.103.apk",
-  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.103/ProcessVaultPro-Setup-1.0.103.exe",
-  "notes": "- **PIN pad comes alive:** every key dips and springs back, lights up, and sends rings out across the pad like a stone dropped in water; the PIN dots pop in with a glow.\n- **Pattern lock in neon:** the line you draw glows like a neon tube (soft halo, coloured tube, white-hot core) and gently shimmers; the dots you've touched light up.\n- **Tools keep the same size in every direction:** on a phone each tool is the size it has upright (two side by side), so turning the phone sideways shows more of them at once; the same on tablets.\n- **Power button** (top right, next to the gear): closes the app completely (force close, background watching included). It asks \"Close Process Vault Pro?\" Yes / No, with \"Never ask me again\" \u2014 Settings \u2192 Ask before closing the app turns the question back on."
+  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.104/ProcessVaultPro-1.0.104.apk",
+  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.104/ProcessVaultPro-Setup-1.0.104.exe",
+  "notes": "- **Rename a PC** (\u22ee on its card \u2192 Rename): changes only the name shown in the app on this phone; the PC keeps its Windows name, and the name you chose stays even when the PC reports its own."
 }

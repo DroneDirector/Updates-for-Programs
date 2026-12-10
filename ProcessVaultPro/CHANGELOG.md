@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+## 1.0.104 (2026-12-10)
+- **Rename a PC** (⋮ on its card → Rename): changes only the name shown in the app on this phone; the PC keeps its Windows name, and the name you chose stays even when the PC reports its own.
+
 ## 1.0.103 (2026-12-10)
 - **PIN pad comes alive:** every key dips and springs back, lights up, and sends rings out across the pad like a stone dropped in water; the PIN dots pop in with a glow.
 - **Pattern lock in neon:** the line you draw glows like a neon tube (soft halo, coloured tube, white-hot core) and gently shimmers; the dots you've touched light up.
