@@ -1,6 +1,11 @@
 # Ledgerly Pro changelog
 
 ## Unreleased
+- Two-step verification (Settings → Security & privacy → Two-step verification, off by default) now gives you a QR code to scan, and works with Google Authenticator, Microsoft Authenticator, Authy, 1Password, Bitwarden, Proton Pass, Apple Passwords and any other authenticator app. When you turn it on you get 9 one-time backup codes to copy, save or share. If you lose your authenticator app, sign in with your password and a backup code; two-step verification is then switched off so you can set it up again. You can make 9 new codes at any time, which stops the old ones from working
+- Updates: a new version is found straight after it's published. Before, GitHub's download servers could show the old version for up to 5 minutes
+- About (Settings → Updates): shows only the version number, without the build number
+
+## Unreleased
 - Updates: a new "Test connection" button (Settings → Updates) checks step by step that the device can find the update server, download and read the update information, and reach the update file, and shows ✓ or ✗ with the reason for each step
 - Updates: when checking fails, the app now says exactly why (update server not found, no answer, secure connection failed, update information missing or unreadable) instead of "Try again when you're online"
 
