@@ -1,8 +1,8 @@
 {
   "app": "Process Vault Pro",
-  "version": "1.0.75",
+  "version": "1.0.79",
   "date": "2026-12-10",
-  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.75/ProcessVaultPro-1.0.75.apk",
-  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.75/ProcessVaultPro-Setup-1.0.75.exe",
-  "notes": "- **Updating a PC shows a progress bar** on the phone (Updates \u2192 Your PCs, and Tools \u2192 Update PC app): the PC looking up the update, downloading with percentage and MB, installing, starting again, and \"\u2713 updated to \u2026\" when it's back."
+  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.79/ProcessVaultPro-1.0.79.apk",
+  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.79/ProcessVaultPro-Setup-1.0.79.exe",
+  "notes": "- **PC Bluetooth** is clearly the PC's own (never the phone's or tablet's). Turning it off now also works when Windows refuses the normal switch, by turning the PC's Bluetooth adapter off and back on.\n- **Bluetooth:** turn each paired device off and on again (it stays paired), or Bluetooth for everything. Also right inside Sound output, for headsets and speakers.\n- **Sound output:** turn any speaker, headset or microphone off (Windows stops using it) and turn it back on later \u2014 turned-off devices stay in the list.\n- **Remote screen \u2192 Sound plays on the phone only:** while Sound is on, the PC's own speakers are muted; turn Sound off (or leave the remote screen) and the speakers come back exactly as they were. If the PC app ever closes unexpectedly, the speakers are turned back on the next time it starts."
 }

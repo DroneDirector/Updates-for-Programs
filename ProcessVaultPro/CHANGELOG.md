@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## 1.0.79 (2026-12-10)
+- **PC Bluetooth** is clearly the PC's own (never the phone's or tablet's). Turning it off now also works when Windows refuses the normal switch, by turning the PC's Bluetooth adapter off and back on.
+- **Bluetooth:** turn each paired device off and on again (it stays paired), or Bluetooth for everything. Also right inside Sound output, for headsets and speakers.
+- **Sound output:** turn any speaker, headset or microphone off (Windows stops using it) and turn it back on later — turned-off devices stay in the list.
+- **Remote screen → Sound plays on the phone only:** while Sound is on, the PC's own speakers are muted; turn Sound off (or leave the remote screen) and the speakers come back exactly as they were. If the PC app ever closes unexpectedly, the speakers are turned back on the next time it starts.
+
 ## 1.0.75 (2026-12-10)
 - **Updating a PC shows a progress bar** on the phone (Updates → Your PCs, and Tools → Update PC app): the PC looking up the update, downloading with percentage and MB, installing, starting again, and "✓ updated to …" when it's back.
 
