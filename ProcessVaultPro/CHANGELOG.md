@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+## 1.0.99 (2026-12-10)
+- **Tools on phones:** two side by side only when the phone is upright; sideways it stays as before.
+- **Settings → Security → Lock folders:** when on, your PIN, pattern or fingerprint is asked every time you open a folder on the PC (File Explorer, Storage). Off: folders open without asking.
+- **Settings → Security → Ask before deleting files:** when on (default), deleting asks "Are you sure?" and then your security; off: only "Are you sure?". Windows' own files are always locked either way — they can only go through Force delete, which always asks for your security and "Are you absolutely sure?". Turning either setting off asks for your security first.
+
 ## 1.0.98 (2026-12-10)
 - **Tools on phones:** always two tools side by side, so it's quicker to find what you want on a small screen (tablets keep fitting as many as there's room for).
 

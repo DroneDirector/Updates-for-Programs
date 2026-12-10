@@ -1,8 +1,8 @@
 {
   "app": "Process Vault Pro",
-  "version": "1.0.98",
+  "version": "1.0.99",
   "date": "2026-12-10",
-  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.98/ProcessVaultPro-1.0.98.apk",
-  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.98/ProcessVaultPro-Setup-1.0.98.exe",
-  "notes": "- **Tools on phones:** always two tools side by side, so it's quicker to find what you want on a small screen (tablets keep fitting as many as there's room for)."
+  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.99/ProcessVaultPro-1.0.99.apk",
+  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.99/ProcessVaultPro-Setup-1.0.99.exe",
+  "notes": "- **Tools on phones:** two side by side only when the phone is upright; sideways it stays as before.\n- **Settings \u2192 Security \u2192 Lock folders:** when on, your PIN, pattern or fingerprint is asked every time you open a folder on the PC (File Explorer, Storage). Off: folders open without asking.\n- **Settings \u2192 Security \u2192 Ask before deleting files:** when on (default), deleting asks \"Are you sure?\" and then your security; off: only \"Are you sure?\". Windows' own files are always locked either way \u2014 they can only go through Force delete, which always asks for your security and \"Are you absolutely sure?\". Turning either setting off asks for your security first."
 }
