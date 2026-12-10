@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+## 1.0.93 (2026-12-10)
+- **Download in the photo/video pop-up:** next to Delete — copies it from the PC to this phone (Pictures or Movies → Process Vault, so it shows in the gallery), with a percentage.
+
 ## 1.0.92 (2026-12-10)
 - **Recycle Bin in What kind of files:** shows whether it's empty or how much is in it; tap it to drop down its items and restore or delete them for good (one or several), right there.
 
