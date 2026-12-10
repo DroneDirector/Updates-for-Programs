@@ -1,6 +1,11 @@
 # Process Vault Pro – changelog
 
 ## Unreleased
+
+## 1.0.67 (2026-12-10)
+- **Updates come from the public Updates-for-Programs repo** (the source code stays private), so updating from inside the apps works again.
+
+## 1.0.64 (2026-12-09)
 - **When a program has no quiet uninstall, two ways on:** "Open its uninstaller" opens it on the PC and takes you to the remote screen to click through it; "Remove it anyway" (after "Are you sure?") closes the program and deletes its folder, its desktop/Start menu shortcuts and its entry in the programs list. Never offered for what Windows needs, drivers, or folders shared with other programs.
 - **Uninstall tells you why:** when a program can't be removed quietly, the reason now shows under it in plain words (e.g. "the uninstaller kept waiting for someone to click it on the PC", "another install was running", "the list entry is a leftover", "its uninstaller file is missing"), with Try again.
 - **Steam games uninstall quietly:** Steam's own uninstall always asks inside Steam, so the PC now removes the game's files and its Steam record itself (Steam is closed for a moment and started again).

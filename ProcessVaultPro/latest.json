@@ -1,0 +1,8 @@
+{
+  "app": "Process Vault Pro",
+  "version": "1.0.67",
+  "date": "2026-12-10",
+  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.67/ProcessVaultPro-1.0.67.apk",
+  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.67/ProcessVaultPro-Setup-1.0.67.exe",
+  "notes": "- **Updates come from the public Updates-for-Programs repo** (the source code stays private), so updating from inside the apps works again."
+}
