@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+## 1.0.75 (2026-12-10)
+- **Updating a PC shows a progress bar** on the phone (Updates → Your PCs, and Tools → Update PC app): the PC looking up the update, downloading with percentage and MB, installing, starting again, and "✓ updated to …" when it's back.
+
 ## 1.0.73 (2026-12-10)
 - **Sources → a window now goes full screen on the PC:** the program you pick is brought in front of everything and maximised; a full-screen game or video in front of it (e.g. Airport Dynasty Pro) is minimised. Works in picture mode too.
 

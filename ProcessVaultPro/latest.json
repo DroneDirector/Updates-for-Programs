@@ -1,8 +1,8 @@
 {
   "app": "Process Vault Pro",
-  "version": "1.0.73",
+  "version": "1.0.75",
   "date": "2026-12-10",
-  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.73/ProcessVaultPro-1.0.73.apk",
-  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.73/ProcessVaultPro-Setup-1.0.73.exe",
-  "notes": "- **Sources \u2192 a window now goes full screen on the PC:** the program you pick is brought in front of everything and maximised; a full-screen game or video in front of it (e.g. Airport Dynasty Pro) is minimised. Works in picture mode too."
+  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.75/ProcessVaultPro-1.0.75.apk",
+  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.75/ProcessVaultPro-Setup-1.0.75.exe",
+  "notes": "- **Updating a PC shows a progress bar** on the phone (Updates \u2192 Your PCs, and Tools \u2192 Update PC app): the PC looking up the update, downloading with percentage and MB, installing, starting again, and \"\u2713 updated to \u2026\" when it's back."
 }
