@@ -1,8 +1,8 @@
 {
   "app": "Process Vault Pro",
-  "version": "1.0.97",
+  "version": "1.0.98",
   "date": "2026-12-10",
-  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.97/ProcessVaultPro-1.0.97.apk",
-  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.97/ProcessVaultPro-Setup-1.0.97.exe",
-  "notes": "- **File Explorer \u2192 View, Sort and Group by**, like Windows Explorer: Extra large / Large / Medium / Small icons, Tiles, List or Details (a table with name, date changed, type and size); sort by name, date, type or size, either way round; group by date (Today, Yesterday, Earlier this week\u2026), type, size (Tiny \u2026 Huge) or first letter. Your choice is remembered."
+  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.98/ProcessVaultPro-1.0.98.apk",
+  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.98/ProcessVaultPro-Setup-1.0.98.exe",
+  "notes": "- **Tools on phones:** always two tools side by side, so it's quicker to find what you want on a small screen (tablets keep fitting as many as there's room for)."
 }

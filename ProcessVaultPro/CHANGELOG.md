@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+## 1.0.98 (2026-12-10)
+- **Tools on phones:** always two tools side by side, so it's quicker to find what you want on a small screen (tablets keep fitting as many as there's room for).
+
 ## 1.0.97 (2026-12-10)
 - **File Explorer → View, Sort and Group by**, like Windows Explorer: Extra large / Large / Medium / Small icons, Tiles, List or Details (a table with name, date changed, type and size); sort by name, date, type or size, either way round; group by date (Today, Yesterday, Earlier this week…), type, size (Tiny … Huge) or first letter. Your choice is remembered.
 
