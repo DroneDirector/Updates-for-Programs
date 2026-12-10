@@ -1,6 +1,13 @@
 # Ledgerly Pro changelog
 
 ## Unreleased
+- Statistics (side bar and menu, next to Reports): curves and charts for income, expenses and profit per month, profit over time, money received against invoiced, and how customers pay (on time or late, days to get paid, overdue now and over time). Also each customer's payment habits, which weekday customers pay, top customers, new customers, invoices per month, quotes won, where the money goes, and time tracked. Tap any curve to see that month's numbers. Choose 3 months, 6 months, 12 months, 2 years or all time
+- Thank-you e-mail (Settings → E-mail, off by default): when an invoice is paid in full, the customer automatically gets a thank-you with the paid invoice, carrying the PAID stamp, attached
+- Search: the search field is now coloured like the rest of the app, with bright, easy-to-read text
+- Layout: long names in page headers now use two lines instead of being cut off, icons on cards are clearly visible in dark mode, a customer's history shows "Invoice INV-1001" instead of repeating the customer's name, and there's room under the last button on the customer page
+- Customer page: a new "Earned in total" card shows how much that customer has paid you, all time. The "Invoiced" card's icon is now clearly visible in dark mode
+
+## Unreleased
 - Expenses: 60 standard expense categories, the same ones the big invoicing and bookkeeping programs use: goods for resale, freight, IT and hardware, utilities, cleaning, flights, hotels, parking, car lease, salaries, pension, accounting, legal fees, licences, payment fees, depreciation and more. A "Find a category" box helps you pick quickly. Existing companies get the new categories added automatically, and their own categories are kept
 - Customers: under each customer in the list, "Earned in total" shows how much that customer has paid you, all time
 
