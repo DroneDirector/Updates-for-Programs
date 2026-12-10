@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+## 1.0.95 (2026-12-10)
+- **File Explorer** (new tool): every drive and folder on the PC, grid or list, search and sort. Photos, videos and music show their pictures; tap for the pop-up (blurred background) to look, play, **download to the phone** or delete (asks first). Any other file: download to the phone, open it on the PC, or delete.
+- **Full screen** button in the photo/video pop-up (Storage and File Explorer), and a button to leave full screen again.
+- **Music & audio** (Storage → What kind of files): cover art, the same pop-up with a player, Download (to Music → Process Vault) and Delete with "Are you sure?".
+- Storage's stats and "What kind of files" no longer vanish when the PC app restarts (e.g. after an update) while you're looking.
+- **Video thumbnails load much faster** (small pictures made ahead of time and kept on the PC; the pop-up still shows full quality), and **video quality** can be chosen in the pop-up: the file's own resolution or track(s), or 1440p / 1080p / 720p / 480p… made by the PC's graphics card.
+- **Storage no longer looks through a whole drive again and again:** the drive report is saved on the PC, so it's there straight away after a restart or update, and the PC then follows every change on the drive by itself (new, deleted, renamed files) and keeps the report current. It shows how many changes it has followed; "Look again (full pass)" still does a complete look when you want one. (Changes made while the PC app is closed aren't seen until then.)
+- **Recycle Bin:** "Delete all … for good" empties it in one go (asks first); single items still have their own delete.
+
 ## 1.0.93 (2026-12-10)
 - **Download in the photo/video pop-up:** next to Delete — copies it from the PC to this phone (Pictures or Movies → Process Vault, so it shows in the gallery), with a percentage.
 
