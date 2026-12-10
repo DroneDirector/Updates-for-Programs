@@ -1,6 +1,12 @@
 # Ledgerly Pro changelog
 
 ## Unreleased
+- Profit by customer and project (Reports → Profit by customer): income minus expenses, mileage and your own time per customer or per project, with margin and what each hour actually earned. Enter your hourly cost to count your time
+- Period lock (Settings → Period lock, or "Reported? Lock everything up to …" under the VAT report): once a period is reported, nothing dated in it can be created, changed or deleted. Payments dated later, e-mails and signatures still work. Locking and unlocking ask for your password
+- Customer signature: on any quote, proposal or invoice, tap "Customer signs on this device", hand over the phone and let the customer sign with a finger. The signature, name and date go on the PDF, and a quote can be marked accepted at the same time
+- Global search: one search box (🔍 on the home screen, at the top of the side bar and in the menu) finds invoices, customers, items, expenses, bills, projects and payment links by name, number, amount, tag or note
+
+## Unreleased
 - PAID stamp: paid invoices and receipts get a green ink stamp that looks like a real rubber stamp, with a thick double border, worn and uneven ink, and the date of payment, slightly tilted. On by default; switch it off under Settings → Templates & branding → Green PAID stamp
 
 ## Unreleased
