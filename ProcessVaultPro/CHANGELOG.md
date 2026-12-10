@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+## 1.0.82 (2026-12-10)
+
+## 1.0.81 (2026-12-10)
+- **Sound output shows disconnected devices too** (a Bluetooth headset that's off, an unplugged headset), marked "Disconnected". Bluetooth ones get a **Connect** button, and any of them can be turned off and on.
+
 ## 1.0.79 (2026-12-10)
 - **PC Bluetooth** is clearly the PC's own (never the phone's or tablet's). Turning it off now also works when Windows refuses the normal switch, by turning the PC's Bluetooth adapter off and back on.
 - **Bluetooth:** turn each paired device off and on again (it stays paired), or Bluetooth for everything. Also right inside Sound output, for headsets and speakers.
