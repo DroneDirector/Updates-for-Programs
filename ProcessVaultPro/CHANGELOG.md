@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+## 1.0.70 (2026-12-10)
+- **Updating shows its progress:** a percentage, MB downloaded of the total and the file name (e.g. ProcessVaultPro-1.0.69.apk), then each step: downloaded, installer opened, and which installer was sent to each PC and what the PC answered.
+- "Update now" in the pop-up opens the Updates page so you can follow along.
+- The Updates page no longer shows where updates come from.
+
 ## 1.0.68 (2026-12-10)
 - **Update check on the Updates page:** shows where updates come from and, after each check, "✓ Update check works" with the time and the newest version online (or "✗ Update check failed").
 
