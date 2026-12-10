@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+## 1.0.96 (2026-12-10)
+- **File Explorer, full version:** a toolbar (This PC, Up, Refresh, Upload, New folder, Pin, Grid/List), a path bar you can tap to jump back, and a start page with pinned and recent folders.
+  - **Upload** files from the phone into the open folder, and **download** one or many to the phone — with percentages.
+  - **Long-press to select several:** Download, Copy, Cut, Duplicate, Zip, Delete (asks first); **Paste here** in any folder to copy or move them.
+  - **Every item's ⋮ menu:** Open / View / Play, Download, Open on the PC, Rename, Duplicate, Copy, Cut, Zip or Unzip, Copy path, Properties (size with everything inside, dates, read-only), Pin, Delete.
+  - Windows' own and protected folders stay protected: nothing is written into or moved out of them.
+
 ## 1.0.95 (2026-12-10)
 - **File Explorer** (new tool): every drive and folder on the PC, grid or list, search and sort. Photos, videos and music show their pictures; tap for the pop-up (blurred background) to look, play, **download to the phone** or delete (asks first). Any other file: download to the phone, open it on the PC, or delete.
 - **Full screen** button in the photo/video pop-up (Storage and File Explorer), and a button to leave full screen again.
