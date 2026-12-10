@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 1.0.89 (2026-12-10)
+- **Biggest folders:** tapping a folder (Users, for example) drops what's inside down right under it, with the same delete, security check and progress bars.
+- **When a delete or uninstall fails, the real reason shows under the item**, in plain words: which program has the file open, read-only, owned by Windows (TrustedInstaller/SYSTEM), no permission, already gone, path too long, drive full or not ready, damaged on disk, or the uninstaller's own reason. It stays until you tap OK.
+
 ## 1.0.88 (2026-12-10)
 - **What kind of files:** tapping a kind now drops its files down right under it, inside the chart's list (tap again to close), with the same delete and progress bar.
 
