@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## 1.0.130 (2026-12-11)
+- **License & Agreement**: read it any time in Settings → License & agreement. It opens as a pop-up over a blurred background, with a contents list, a reading progress bar and a close button (top left).
+- On first start (and once after this update) you tick “I agree to the License & Agreement” before choosing your feature level, or tap “I agree” at the end of the agreement. The PC installer shows it too.
+- Basic is now described as “Simple but powerful”, and High as “Ultra Powerhouse”.
+- The three feature level boxes are now exactly the same size side by side (tablets, and phones turned sideways); the chosen one shows with its colour and border.
+
 ## 1.0.126 (2026-12-11)
 - **Choose tools in Basic and Normal** lists every other tool too, switched off, under “More tools you can add”: turn on the ones you want. High always has every tool, also new ones from updates. Changing the feature level puts the tools back to that level's own set (tools added by hand, hidden tools and favourites from outside it are cleared).
 - Tool counts are now worked out from the real list everywhere (Choose tools, the Tools bar, the feature level cards and Settings), so tools added in later updates are counted by themselves. App tiles like Claude are counted separately (“+1 app”).
