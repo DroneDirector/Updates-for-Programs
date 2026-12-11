@@ -1,8 +1,8 @@
 {
   "app": "Relay Vault Pro",
-  "version": "1.0.123",
+  "version": "1.0.124",
   "date": "2026-12-11",
-  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/relayvault-1.0.123/RelayVaultPro-1.0.123.apk",
-  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/relayvault-1.0.123/RelayVaultPro-Setup-1.0.123.exe",
-  "notes": "- **Feature level: Basic, Normal or High.** Chosen on first start (full screen, right after the splash), and any time later in Settings \u2192 Feature level (the app restarts). Processes, Performance graphs, the remote screen and Settings are the same in every level.\n  - **Basic**: 16 tools, an easy remote screen (Keyboard, Screenshot, Sound, Privacy, zoom), a short PC menu, and the PC status + slider widgets.\n  - **Normal**: 46 tools; the remote screen adds Record, Keys, Sources, Mic and Quality; the full PC menu and all widgets.\n  - **High**: everything (all 64 tools, plus PNG, laser pointer and gamepad in the remote screen).\n  - Favourites always stay visible, whatever the level."
+  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/relayvault-1.0.124/RelayVaultPro-1.0.124.apk",
+  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/relayvault-1.0.124/RelayVaultPro-Setup-1.0.124.exe",
+  "notes": "- **Choose tools** shows how many tools are available in your level and how many are shown (e.g. 40 / 46), plus favourites and hidden counts."
 }

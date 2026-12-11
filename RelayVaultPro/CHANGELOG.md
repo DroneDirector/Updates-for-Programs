@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+## 1.0.124 (2026-12-11)
+- **Choose tools** shows how many tools are available in your level and how many are shown (e.g. 40 / 46), plus favourites and hidden counts.
+
 ## 1.0.123 (2026-12-11)
 - **Feature level: Basic, Normal or High.** Chosen on first start (full screen, right after the splash), and any time later in Settings → Feature level (the app restarts). Processes, Performance graphs, the remote screen and Settings are the same in every level.
   - **Basic**: 16 tools, an easy remote screen (Keyboard, Screenshot, Sound, Privacy, zoom), a short PC menu, and the PC status + slider widgets.
