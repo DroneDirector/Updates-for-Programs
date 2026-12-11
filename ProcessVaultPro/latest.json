@@ -1,8 +1,8 @@
 {
   "app": "Process Vault Pro",
-  "version": "1.0.110",
+  "version": "1.0.112",
   "date": "2026-12-11",
-  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.110/ProcessVaultPro-1.0.110.apk",
-  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.110/ProcessVaultPro-Setup-1.0.110.exe",
-  "notes": "- **Privacy** in Remote screen now really turns the PC's monitors black (it did nothing before). You still see everything on the phone.\n- **Panic button** has a cleaner, more compact look: shield icon, a short \u201cLock \u00b7 Mute \u00b7 Screen off\u201d line and a LOCK badge."
+  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.112/ProcessVaultPro-1.0.112.apk",
+  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.112/ProcessVaultPro-Setup-1.0.112.exe",
+  "notes": "- When the phone updates the PC (with \u201cUpdate my PCs too\u201d on), the PC's \u201cUpdated to \u2026\u201d pop-up now closes by itself once the update is really done, just like pressing OK.\n- **Panic button**: the shield is animated (a gentle pulse and glow), and you can hide the button in Settings \u2192 Security."
 }

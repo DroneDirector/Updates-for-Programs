@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 1.0.112 (2026-12-11)
+- When the phone updates the PC (with “Update my PCs too” on), the PC's “Updated to …” pop-up now closes by itself once the update is really done, just like pressing OK.
+- **Panic button**: the shield is animated (a gentle pulse and glow), and you can hide the button in Settings → Security.
+
 ## 1.0.110 (2026-12-11)
 - **Privacy** in Remote screen now really turns the PC's monitors black (it did nothing before). You still see everything on the phone.
 - **Panic button** has a cleaner, more compact look: shield icon, a short “Lock · Mute · Screen off” line and a LOCK badge.
