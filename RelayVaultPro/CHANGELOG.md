@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 1.0.131 (2026-12-11)
+- **License & agreement** moved in Settings to just above About.
+- The agreement no longer has the money limit (amount paid / 100 euros) in “Limits on responsibility”.
+
 ## 1.0.130 (2026-12-11)
 - **License & Agreement**: read it any time in Settings → License & agreement. It opens as a pop-up over a blurred background, with a contents list, a reading progress bar and a close button (top left).
 - On first start (and once after this update) you tick “I agree to the License & Agreement” before choosing your feature level, or tap “I agree” at the end of the agreement. The PC installer shows it too.

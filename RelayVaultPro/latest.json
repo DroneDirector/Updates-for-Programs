@@ -1,8 +1,8 @@
 {
   "app": "Relay Vault Pro",
-  "version": "1.0.130",
+  "version": "1.0.131",
   "date": "2026-12-11",
-  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/relayvault-1.0.130/RelayVaultPro-1.0.130.apk",
-  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/relayvault-1.0.130/RelayVaultPro-Setup-1.0.130.exe",
-  "notes": "- **License & Agreement**: read it any time in Settings \u2192 License & agreement. It opens as a pop-up over a blurred background, with a contents list, a reading progress bar and a close button (top left).\n- On first start (and once after this update) you tick \u201cI agree to the License & Agreement\u201d before choosing your feature level, or tap \u201cI agree\u201d at the end of the agreement. The PC installer shows it too.\n- Basic is now described as \u201cSimple but powerful\u201d, and High as \u201cUltra Powerhouse\u201d.\n- The three feature level boxes are now exactly the same size side by side (tablets, and phones turned sideways); the chosen one shows with its colour and border."
+  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/relayvault-1.0.131/RelayVaultPro-1.0.131.apk",
+  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/relayvault-1.0.131/RelayVaultPro-Setup-1.0.131.exe",
+  "notes": "- **License & agreement** moved in Settings to just above About.\n- The agreement no longer has the money limit (amount paid / 100 euros) in \u201cLimits on responsibility\u201d."
 }
