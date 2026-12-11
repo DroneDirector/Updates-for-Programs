@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+## 1.0.117 (2026-12-11)
+- **Hardware sensors widget**: the most important readings (temperatures first, then fans, power, clocks) with a temperature graph. Also on the slider widget as an 11th shortcut.
+- **Choose tools** (top of Tools): show or hide each tool, and star favourites. Favourites are always first, both in Tools and in the list.
+- **Hardware sensors**: every temperature, clock, load, power reading, drive health and more, grouped per part. One tap adds fans, voltages and all motherboard sensors (installs the free LibreHardwareMonitor on the PC).
+
 ## 1.0.115 (2026-12-11)
 - **Performance widgets**: every card from the Performance tab (CPU, Memory, GPU, Disk, Network, Disk speed, GPU memory, Committed memory, Processes, Temperatures) as its own home-screen widget, drawn exactly like in the app with its graph. Plus a **slider widget** with all of them: swipe through, or tap a shortcut underneath (all ten on one line). Add them from Tools → Widgets or from the home screen.
 - **App usage**: how long each program was used today, this week or this month.
