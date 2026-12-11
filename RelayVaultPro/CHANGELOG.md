@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+## 1.0.121 (2026-12-11)
+- **Tools**: favourites now have their own section right under Choose tools, with a “Favourites” heading and a thin divider above and below; other apps and tools come after.
+
 ## 1.0.120 (2026-12-11)
 - **Choose tools** sits right under the panic button; the Claude tile is now among the tools below it.
 
