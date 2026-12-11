@@ -1,8 +1,8 @@
 {
   "app": "Relay Vault Pro",
-  "version": "1.0.131",
+  "version": "1.0.132",
   "date": "2026-12-11",
-  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/relayvault-1.0.131/RelayVaultPro-1.0.131.apk",
-  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/relayvault-1.0.131/RelayVaultPro-Setup-1.0.131.exe",
-  "notes": "- **License & agreement** moved in Settings to just above About.\n- The agreement no longer has the money limit (amount paid / 100 euros) in \u201cLimits on responsibility\u201d."
+  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/relayvault-1.0.132/RelayVaultPro-1.0.132.apk",
+  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/relayvault-1.0.132/RelayVaultPro-Setup-1.0.132.exe",
+  "notes": "- **Stronger security**:\n  - The keys that let this phone into your PCs are now encrypted with a key in Android's hardware-backed Keystore (the phone's secure chip where it has one). It can't be copied off the phone.\n  - The PC's identity key is now protected by Windows' own data protection (DPAPI) instead of a password file. Your pairing stays the same.\n  - The phone app is now obfuscated, which makes it much harder to take apart.\n  - The phone app no longer allows unencrypted web connections at all.\n  - Wake requests to your home relay are signed and can't be replayed, and the relay key is never sent over the network. Restart your home relay's container to get the new relay script; the app tells you if it's still the old one."
 }

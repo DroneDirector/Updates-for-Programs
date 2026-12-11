@@ -15,10 +15,12 @@ Uses only Python's standard library. Settings come from environment variables:
   RV_PORT         wake relay port (default 47820, home network / Tailscale only)
   RV_RELAY_PORT   connection relay port (default 47830, forward this one in the router)
 """
-import asyncio, hmac, json, os, re, socket, sys, ipaddress, secrets, threading
+import asyncio, hashlib, hmac, json, os, re, socket, sys, ipaddress, secrets, threading, time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 TOKEN = (os.environ.get("RV_TOKEN") or os.environ.get("PV_TOKEN", "")).strip()   # PV_* = names before the rename
+SIGNED_ONLY = os.environ.get("RV_SIGNED_ONLY", "") == "1"   # refuse the old plain-key requests
+SEEN, SEEN_LOCK = {}, threading.Lock()
 PORT = int(os.environ.get("RV_PORT") or os.environ.get("PV_PORT", "47820"))
 RELAY_PORT = int(os.environ.get("RV_RELAY_PORT") or os.environ.get("PV_RELAY_PORT", "47830"))
 MAC_RE = re.compile(r"^([0-9A-Fa-f]{2}[:-]){5}[0-9A-Fa-f]{2}$")
@@ -73,9 +75,37 @@ class Handler(BaseHTTPRequestHandler):
         self.end_headers()
         self.wfile.write(body)
 
+    def _authorized(self, body=b""):
+        """Signed requests: HMAC-SHA256 of method, path, time and body with the relay key, at most 2 minutes old,
+        each used once (so a recorded request can't be replayed). Phone apps from before signing send the plain key;
+        that still works unless RV_SIGNED_ONLY=1."""
+        ts, sig = self.headers.get("X-RV-Time", ""), self.headers.get("X-RV-Sig", "")
+        if ts and sig:
+            try:
+                t = int(ts)
+            except ValueError:
+                return False
+            if abs(time.time() - t) > 120:
+                return False
+            msg = f"{self.command}\n{self.path}\n{ts}\n".encode() + body
+            good = hmac.new(TOKEN.encode(), msg, hashlib.sha256).hexdigest()
+            if not hmac.compare_digest(good, sig):
+                return False
+            with SEEN_LOCK:
+                now = time.time()
+                for k in [k for k, v in SEEN.items() if now - v > 300]:
+                    del SEEN[k]
+                if sig in SEEN:
+                    return False
+                SEEN[sig] = now
+            return True
+        if SIGNED_ONLY:
+            return False
+        return hmac.compare_digest(self.headers.get("X-PV-Token", "").encode(), TOKEN.encode())
+
     def do_GET(self):
         if self.path.startswith("/ping"):
-            ok = self.headers.get("X-PV-Token", "") == TOKEN
+            ok = self._authorized()
             self._send(200 if ok else 401, {"ok": ok, "relay": "Relay Vault Pro wake relay"})
         else:
             self._send(404, {"error": "not found"})
@@ -83,10 +113,11 @@ class Handler(BaseHTTPRequestHandler):
     def do_POST(self):
         if not self.path.startswith("/wake"):
             return self._send(404, {"error": "not found"})
-        if self.headers.get("X-PV-Token", "") != TOKEN:
+        raw = self.rfile.read(min(int(self.headers.get("Content-Length", "0") or 0), 65536))
+        if not self._authorized(raw):
             return self._send(401, {"error": "wrong relay key"})
         try:
-            data = json.loads(self.rfile.read(int(self.headers.get("Content-Length", "0") or 0)) or b"{}")
+            data = json.loads(raw or b"{}")
         except ValueError:
             return self._send(400, {"error": "bad request"})
         macs = [m for m in data.get("macs", []) if isinstance(m, str) and MAC_RE.match(m)]

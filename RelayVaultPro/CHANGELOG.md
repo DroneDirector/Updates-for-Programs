@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+## 1.0.132 (2026-12-11)
+- **Stronger security**:
+  - The keys that let this phone into your PCs are now encrypted with a key in Android's hardware-backed Keystore (the phone's secure chip where it has one). It can't be copied off the phone.
+  - The PC's identity key is now protected by Windows' own data protection (DPAPI) instead of a password file. Your pairing stays the same.
+  - The phone app is now obfuscated, which makes it much harder to take apart.
+  - The phone app no longer allows unencrypted web connections at all.
+  - Wake requests to your home relay are signed and can't be replayed, and the relay key is never sent over the network. Restart your home relay's container to get the new relay script; the app tells you if it's still the old one.
+
 ## 1.0.131 (2026-12-11)
 - **License & agreement** moved in Settings to just above About.
 - The agreement no longer has the money limit (amount paid / 100 euros) in “Limits on responsibility”.
