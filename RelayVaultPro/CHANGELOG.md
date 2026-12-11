@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+## 1.0.123 (2026-12-11)
+- **Feature level: Basic, Normal or High.** Chosen on first start (full screen, right after the splash), and any time later in Settings → Feature level (the app restarts). Processes, Performance graphs, the remote screen and Settings are the same in every level.
+  - **Basic**: 16 tools, an easy remote screen (Keyboard, Screenshot, Sound, Privacy, zoom), a short PC menu, and the PC status + slider widgets.
+  - **Normal**: 46 tools; the remote screen adds Record, Keys, Sources, Mic and Quality; the full PC menu and all widgets.
+  - **High**: everything (all 64 tools, plus PNG, laser pointer and gamepad in the remote screen).
+  - Favourites always stay visible, whatever the level.
+
 ## 1.0.122 (2026-12-11)
 - **New start screen** on the phone and the PC: “RELAY VAULT PRO”, and the animation now shows the relay — the vault hub between a phone and a PC, data passing through it both ways, relay waves rippling out.
 - Screenshots, recordings and downloads from the PC now go to the **Relay Vault** folder on the phone.
