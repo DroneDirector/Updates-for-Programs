@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+## 1.0.119 (2026-12-11)
+- **Relay Vault Pro inside too**: the PC program is now RelayVaultPro.exe, with new names for its folders, start-with-Windows tasks, sign-in service, firewall rules and update files. Everything moves over by itself: settings, pairing, saved scans, macros and usage stay. Home relays set up before keep working.
+
 ## 1.0.118 (2026-12-11)
 - **New name: Relay Vault Pro** (was Process Vault Pro) — on the phone, the PC, the installer, the Start menu and in updates. Your settings, paired phones and PCs stay as they are.
 

@@ -11,16 +11,16 @@ Two jobs:
     and cannot read them. Only port 47830 (TCP) has to be forwarded in the router to this NAS.
 
 Uses only Python's standard library. Settings come from environment variables:
-  PV_TOKEN        relay key the phone and PC must send (required; copy it from the phone app)
-  PV_PORT         wake relay port (default 47820, home network / Tailscale only)
-  PV_RELAY_PORT   connection relay port (default 47830, forward this one in the router)
+  RV_TOKEN        relay key the phone and PC must send (required; copy it from the phone app)
+  RV_PORT         wake relay port (default 47820, home network / Tailscale only)
+  RV_RELAY_PORT   connection relay port (default 47830, forward this one in the router)
 """
 import asyncio, hmac, json, os, re, socket, sys, ipaddress, secrets, threading
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
-TOKEN = os.environ.get("PV_TOKEN", "").strip()
-PORT = int(os.environ.get("PV_PORT", "47820"))
-RELAY_PORT = int(os.environ.get("PV_RELAY_PORT", "47830"))
+TOKEN = (os.environ.get("RV_TOKEN") or os.environ.get("PV_TOKEN", "")).strip()   # PV_* = names before the rename
+PORT = int(os.environ.get("RV_PORT") or os.environ.get("PV_PORT", "47820"))
+RELAY_PORT = int(os.environ.get("RV_RELAY_PORT") or os.environ.get("PV_RELAY_PORT", "47830"))
 MAC_RE = re.compile(r"^([0-9A-Fa-f]{2}[:-]){5}[0-9A-Fa-f]{2}$")
 
 
@@ -195,7 +195,7 @@ def run_connection_relay():
 
 if __name__ == "__main__":
     if len(TOKEN) < 12:
-        sys.exit("Set PV_TOKEN to a secret of at least 12 characters (the same key you enter in the phone app).")
+        sys.exit("Set RV_TOKEN to a secret of at least 12 characters (the same key you enter in the phone app).")
     threading.Thread(target=run_connection_relay, daemon=True).start()
     print(f"Relay Vault Pro wake relay listening on port {PORT}", flush=True)
     ThreadingHTTPServer(("0.0.0.0", PORT), Handler).serve_forever()
