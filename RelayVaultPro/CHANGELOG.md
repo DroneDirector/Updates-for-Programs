@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 1.0.122 (2026-12-11)
+- **New start screen** on the phone and the PC: “RELAY VAULT PRO”, and the animation now shows the relay — the vault hub between a phone and a PC, data passing through it both ways, relay waves rippling out.
+- Screenshots, recordings and downloads from the PC now go to the **Relay Vault** folder on the phone.
+
 ## 1.0.121 (2026-12-11)
 - **Tools**: favourites now have their own section right under Choose tools, with a “Favourites” heading and a thin divider above and below; other apps and tools come after.
 
