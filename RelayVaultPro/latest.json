@@ -1,8 +1,8 @@
 {
   "app": "Relay Vault Pro",
-  "version": "1.0.119",
+  "version": "1.0.120",
   "date": "2026-12-11",
-  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.119/RelayVaultPro-1.0.119.apk",
-  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.119/RelayVaultPro-Setup-1.0.119.exe",
-  "notes": "- **Relay Vault Pro inside too**: the PC program is now RelayVaultPro.exe, with new names for its folders, start-with-Windows tasks, sign-in service, firewall rules and update files. Everything moves over by itself: settings, pairing, saved scans, macros and usage stay. Home relays set up before keep working."
+  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/relayvault-1.0.120/RelayVaultPro-1.0.120.apk",
+  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/relayvault-1.0.120/RelayVaultPro-Setup-1.0.120.exe",
+  "notes": "- **Choose tools** sits right under the panic button; the Claude tile is now among the tools below it."
 }

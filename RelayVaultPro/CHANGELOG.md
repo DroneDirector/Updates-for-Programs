@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+## 1.0.120 (2026-12-11)
+- **Choose tools** sits right under the panic button; the Claude tile is now among the tools below it.
+
 ## 1.0.119 (2026-12-11)
 - **Relay Vault Pro inside too**: the PC program is now RelayVaultPro.exe, with new names for its folders, start-with-Windows tasks, sign-in service, firewall rules and update files. Everything moves over by itself: settings, pairing, saved scans, macros and usage stay. Home relays set up before keep working.
 
