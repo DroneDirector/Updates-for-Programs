@@ -1,8 +1,8 @@
 {
   "app": "Process Vault Pro",
-  "version": "1.0.112",
+  "version": "1.0.115",
   "date": "2026-12-11",
-  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.112/ProcessVaultPro-1.0.112.apk",
-  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.112/ProcessVaultPro-Setup-1.0.112.exe",
-  "notes": "- When the phone updates the PC (with \u201cUpdate my PCs too\u201d on), the PC's \u201cUpdated to \u2026\u201d pop-up now closes by itself once the update is really done, just like pressing OK.\n- **Panic button**: the shield is animated (a gentle pulse and glow), and you can hide the button in Settings \u2192 Security."
+  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.115/ProcessVaultPro-1.0.115.apk",
+  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.115/ProcessVaultPro-Setup-1.0.115.exe",
+  "notes": "- **Performance widgets**: every card from the Performance tab (CPU, Memory, GPU, Disk, Network, Disk speed, GPU memory, Committed memory, Processes, Temperatures) as its own home-screen widget, drawn exactly like in the app with its graph. Plus a **slider widget** with all of them: swipe through, or tap a shortcut underneath (all ten on one line). Add them from Tools \u2192 Widgets or from the home screen.\n- **App usage**: how long each program was used today, this week or this month.\n- **Printers**: print photos and files from the phone, see and cancel print jobs, choose the default printer.\n- **Talk & dictate**: the PC says what you type, or types what you say into the phone.\n- **Window manager**: every open window per monitor: bring to front, minimize, maximize, snap left/right, move to another monitor, close.\n- **Backup**: copy chosen folders to another drive, by hand or every day, only new and changed files, with progress.\n- **Focus mode**: block chosen websites on the PC for a set time; they open again by themselves.\n- **Macros**: record mouse and keyboard on the PC and replay with one tap, with speed and repeat.\n- **Find my PC**: where the PC is connected from (area, provider, Wi-Fi, IPs), on the map, and a loud ringing sound.\n- **Driver updates**: newer drivers from Windows Update, installed from the phone; shows the graphics driver in use.\n- **Device batteries**: battery levels of Bluetooth devices, controllers and the PC's own battery or UPS."
 }

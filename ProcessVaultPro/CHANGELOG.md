@@ -2,6 +2,19 @@
 
 ## Unreleased
 
+## 1.0.115 (2026-12-11)
+- **Performance widgets**: every card from the Performance tab (CPU, Memory, GPU, Disk, Network, Disk speed, GPU memory, Committed memory, Processes, Temperatures) as its own home-screen widget, drawn exactly like in the app with its graph. Plus a **slider widget** with all of them: swipe through, or tap a shortcut underneath (all ten on one line). Add them from Tools → Widgets or from the home screen.
+- **App usage**: how long each program was used today, this week or this month.
+- **Printers**: print photos and files from the phone, see and cancel print jobs, choose the default printer.
+- **Talk & dictate**: the PC says what you type, or types what you say into the phone.
+- **Window manager**: every open window per monitor: bring to front, minimize, maximize, snap left/right, move to another monitor, close.
+- **Backup**: copy chosen folders to another drive, by hand or every day, only new and changed files, with progress.
+- **Focus mode**: block chosen websites on the PC for a set time; they open again by themselves.
+- **Macros**: record mouse and keyboard on the PC and replay with one tap, with speed and repeat.
+- **Find my PC**: where the PC is connected from (area, provider, Wi-Fi, IPs), on the map, and a loud ringing sound.
+- **Driver updates**: newer drivers from Windows Update, installed from the phone; shows the graphics driver in use.
+- **Device batteries**: battery levels of Bluetooth devices, controllers and the PC's own battery or UPS.
+
 ## 1.0.112 (2026-12-11)
 - When the phone updates the PC (with “Update my PCs too” on), the PC's “Updated to …” pop-up now closes by itself once the update is really done, just like pressing OK.
 - **Panic button**: the shield is animated (a gentle pulse and glow), and you can hide the button in Settings → Security.
