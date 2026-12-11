@@ -1,8 +1,8 @@
 {
   "app": "Process Vault Pro",
-  "version": "1.0.108",
-  "date": "2026-12-10",
-  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.108/ProcessVaultPro-1.0.108.apk",
-  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.108/ProcessVaultPro-Setup-1.0.108.exe",
-  "notes": "- **Google Play version**: every release now also comes as an App Bundle for Google Play. That version is updated by Google Play itself (a download bar, then \u201cRestart to update\u201d; important updates open Play's \u201cUpdate now\u201d screen). The phone app you install yourself keeps updating as before."
+  "version": "1.0.110",
+  "date": "2026-12-11",
+  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.110/ProcessVaultPro-1.0.110.apk",
+  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.110/ProcessVaultPro-Setup-1.0.110.exe",
+  "notes": "- **Privacy** in Remote screen now really turns the PC's monitors black (it did nothing before). You still see everything on the phone.\n- **Panic button** has a cleaner, more compact look: shield icon, a short \u201cLock \u00b7 Mute \u00b7 Screen off\u201d line and a LOCK badge."
 }

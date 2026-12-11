@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 1.0.110 (2026-12-11)
+- **Privacy** in Remote screen now really turns the PC's monitors black (it did nothing before). You still see everything on the phone.
+- **Panic button** has a cleaner, more compact look: shield icon, a short “Lock · Mute · Screen off” line and a LOCK badge.
+
 ## 1.0.108 (2026-12-10)
 - **Google Play version**: every release now also comes as an App Bundle for Google Play. That version is updated by Google Play itself (a download bar, then “Restart to update”; important updates open Play's “Update now” screen). The phone app you install yourself keeps updating as before.
 
