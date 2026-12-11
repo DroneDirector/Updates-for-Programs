@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 1.0.126 (2026-12-11)
+- **Choose tools in Basic and Normal** lists every other tool too, switched off, under “More tools you can add”: turn on the ones you want. High always has every tool, also new ones from updates. Changing the feature level puts the tools back to that level's own set (tools added by hand, hidden tools and favourites from outside it are cleared).
+- Tool counts are now worked out from the real list everywhere (Choose tools, the Tools bar, the feature level cards and Settings), so tools added in later updates are counted by themselves. App tiles like Claude are counted separately (“+1 app”).
+
 ## 1.0.124 (2026-12-11)
 - **Choose tools** shows how many tools are available in your level and how many are shown (e.g. 40 / 46), plus favourites and hidden counts.
 

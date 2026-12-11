@@ -1,8 +1,8 @@
 {
   "app": "Relay Vault Pro",
-  "version": "1.0.124",
+  "version": "1.0.126",
   "date": "2026-12-11",
-  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/relayvault-1.0.124/RelayVaultPro-1.0.124.apk",
-  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/relayvault-1.0.124/RelayVaultPro-Setup-1.0.124.exe",
-  "notes": "- **Choose tools** shows how many tools are available in your level and how many are shown (e.g. 40 / 46), plus favourites and hidden counts."
+  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/relayvault-1.0.126/RelayVaultPro-1.0.126.apk",
+  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/relayvault-1.0.126/RelayVaultPro-Setup-1.0.126.exe",
+  "notes": "- **Choose tools in Basic and Normal** lists every other tool too, switched off, under \u201cMore tools you can add\u201d: turn on the ones you want. High always has every tool, also new ones from updates. Changing the feature level puts the tools back to that level's own set (tools added by hand, hidden tools and favourites from outside it are cleared).\n- Tool counts are now worked out from the real list everywhere (Choose tools, the Tools bar, the feature level cards and Settings), so tools added in later updates are counted by themselves. App tiles like Claude are counted separately (\u201c+1 app\u201d)."
 }
