@@ -1,6 +1,9 @@
-# Process Vault Pro – changelog
+# Relay Vault Pro – changelog
 
 ## Unreleased
+
+## 1.0.118 (2026-12-11)
+- **New name: Relay Vault Pro** (was Process Vault Pro) — on the phone, the PC, the installer, the Start menu and in updates. Your settings, paired phones and PCs stay as they are.
 
 ## 1.0.117 (2026-12-11)
 - **Hardware sensors widget**: the most important readings (temperatures first, then fans, power, clocks) with a temperature graph. Also on the slider widget as an 11th shortcut.

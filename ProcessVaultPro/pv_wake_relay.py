@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Process Vault Pro - home relay for a NAS (Synology, QNAP, Unraid, TrueNAS or any always-on Linux box).
+Relay Vault Pro - home relay for a NAS (Synology, QNAP, Unraid, TrueNAS or any always-on Linux box).
 
 Two jobs:
  1. Wake relay (port 47820): the phone asks it to wake the PC; it sends the Wake-on-LAN "magic packet"
@@ -76,7 +76,7 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         if self.path.startswith("/ping"):
             ok = self.headers.get("X-PV-Token", "") == TOKEN
-            self._send(200 if ok else 401, {"ok": ok, "relay": "Process Vault Pro wake relay"})
+            self._send(200 if ok else 401, {"ok": ok, "relay": "Relay Vault Pro wake relay"})
         else:
             self._send(404, {"error": "not found"})
 
@@ -187,7 +187,7 @@ async def handle(reader, writer):
 def run_connection_relay():
     async def main():
         srv = await asyncio.start_server(handle, "0.0.0.0", RELAY_PORT)
-        print(f"Process Vault Pro connection relay listening on port {RELAY_PORT}", flush=True)
+        print(f"Relay Vault Pro connection relay listening on port {RELAY_PORT}", flush=True)
         async with srv:
             await srv.serve_forever()
     asyncio.run(main())
@@ -197,5 +197,5 @@ if __name__ == "__main__":
     if len(TOKEN) < 12:
         sys.exit("Set PV_TOKEN to a secret of at least 12 characters (the same key you enter in the phone app).")
     threading.Thread(target=run_connection_relay, daemon=True).start()
-    print(f"Process Vault Pro wake relay listening on port {PORT}", flush=True)
+    print(f"Relay Vault Pro wake relay listening on port {PORT}", flush=True)
     ThreadingHTTPServer(("0.0.0.0", PORT), Handler).serve_forever()

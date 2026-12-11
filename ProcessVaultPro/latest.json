@@ -1,8 +1,8 @@
 {
-  "app": "Process Vault Pro",
-  "version": "1.0.117",
+  "app": "Relay Vault Pro",
+  "version": "1.0.118",
   "date": "2026-12-11",
-  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.117/ProcessVaultPro-1.0.117.apk",
-  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.117/ProcessVaultPro-Setup-1.0.117.exe",
-  "notes": "- **Hardware sensors widget**: the most important readings (temperatures first, then fans, power, clocks) with a temperature graph. Also on the slider widget as an 11th shortcut.\n- **Choose tools** (top of Tools): show or hide each tool, and star favourites. Favourites are always first, both in Tools and in the list.\n- **Hardware sensors**: every temperature, clock, load, power reading, drive health and more, grouped per part. One tap adds fans, voltages and all motherboard sensors (installs the free LibreHardwareMonitor on the PC)."
+  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.118/ProcessVaultPro-1.0.118.apk",
+  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/processvault-1.0.118/ProcessVaultPro-Setup-1.0.118.exe",
+  "notes": "- **New name: Relay Vault Pro** (was Process Vault Pro) \u2014 on the phone, the PC, the installer, the Start menu and in updates. Your settings, paired phones and PCs stay as they are."
 }
