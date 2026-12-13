@@ -2,6 +2,18 @@
 
 ## Unreleased
 
+## 1.0.134 (2026-12-13)
+- **Win touch**: a third control mode where your fingers work like a real Windows touchscreen. Pinch-zoom inside apps, swipe photos and use Windows touch gestures (needs Windows 10 October 2018 update or newer).
+- **Pen with pressure**: a stylus on the tablet works as a Windows pen with pressure, the eraser end and the barrel button. Palm rejection ignores your hand while you draw (Settings).
+- **Zoom spots**: the new Spots button jumps to the left, middle or right third of a wide screen, the whole screen, or views you saved yourself.
+- **Tablet as a second monitor**: the 2nd monitor button adds a virtual monitor to the PC and shows it full screen on the tablet. The first time, the PC installs Parsec's free virtual display driver. The monitor is removed again when you stop it or close the remote screen.
+- **Guest access**: under Paired devices, create a one-time code that gives a friend 30 minutes to 1 day of access, view only or full control. Guests can only use the remote screen, and you can stop their access at any time.
+- **Your phone's notifications on the PC**: they pop up in the corner of the PC screen. Turn it on in Settings → Language, notifications & safety, and choose which apps.
+- **Danish and Faroese**: choose the language in Settings → Language, notifications & safety. Most of the app is translated; the rest stays in English for now.
+- **Fingerprint for risky actions**: shut down, restart, sleep, sign out, ending tasks and the panic button can ask for your fingerprint or face first. One OK covers 30 seconds.
+- **"Connected" sign on the PC**: while a phone has the remote screen open, a small bar at the top of the PC screen shows who is connected, with a Disconnect button. It never shows on the phone, and you can turn it off on the PC.
+- **Gesture guide**: a short guide to the gestures, scroll wheels and pen the first time you open the remote screen. You can show it again from Settings.
+
 ## 1.0.133 (2026-12-13)
 - **Sideways scroll wheel**: a new scroll wheel along the bottom of the remote screen scrolls left and right, just like the one on the right edge scrolls up and down. Drag it, or tap the arrows for one step. It works in any PC window, game or page that supports sideways scrolling, not only in browsers. You can turn it off in Settings.
 - The Mouse & keyboard tool also has a sideways scroll strip under the trackpad.
