@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 1.0.133 (2026-12-13)
+- **Sideways scroll wheel**: a new scroll wheel along the bottom of the remote screen scrolls left and right, just like the one on the right edge scrolls up and down. Drag it, or tap the arrows for one step. It works in any PC window, game or page that supports sideways scrolling, not only in browsers. You can turn it off in Settings.
+- The Mouse & keyboard tool also has a sideways scroll strip under the trackpad.
+
 ## 1.0.132 (2026-12-11)
 - **Stronger security**:
   - The keys that let this phone into your PCs are now encrypted with a key in Android's hardware-backed Keystore (the phone's secure chip where it has one). It can't be copied off the phone.

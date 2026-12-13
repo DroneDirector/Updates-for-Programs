@@ -1,8 +1,8 @@
 {
   "app": "Relay Vault Pro",
-  "version": "1.0.132",
-  "date": "2026-12-11",
-  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/relayvault-1.0.132/RelayVaultPro-1.0.132.apk",
-  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/relayvault-1.0.132/RelayVaultPro-Setup-1.0.132.exe",
-  "notes": "- **Stronger security**:\n  - The keys that let this phone into your PCs are now encrypted with a key in Android's hardware-backed Keystore (the phone's secure chip where it has one). It can't be copied off the phone.\n  - The PC's identity key is now protected by Windows' own data protection (DPAPI) instead of a password file. Your pairing stays the same.\n  - The phone app is now obfuscated, which makes it much harder to take apart.\n  - The phone app no longer allows unencrypted web connections at all.\n  - Wake requests to your home relay are signed and can't be replayed, and the relay key is never sent over the network. Restart your home relay's container to get the new relay script; the app tells you if it's still the old one."
+  "version": "1.0.133",
+  "date": "2026-12-13",
+  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/relayvault-1.0.133/RelayVaultPro-1.0.133.apk",
+  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/relayvault-1.0.133/RelayVaultPro-Setup-1.0.133.exe",
+  "notes": "- **Sideways scroll wheel**: a new scroll wheel along the bottom of the remote screen scrolls left and right, just like the one on the right edge scrolls up and down. Drag it, or tap the arrows for one step. It works in any PC window, game or page that supports sideways scrolling, not only in browsers. You can turn it off in Settings.\n- The Mouse & keyboard tool also has a sideways scroll strip under the trackpad."
 }
