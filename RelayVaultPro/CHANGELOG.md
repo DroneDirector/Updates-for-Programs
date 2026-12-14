@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+## 1.0.136 (2026-12-14)
+- Fixed: the app could close when you opened the remote screen, before the PC had sent its screen size.
+
 ## 1.0.135 (2026-12-14)
 - Better crash reports: if the app closes unexpectedly, the reason is reported straight away, including crashes deep inside Android, so problems can be found and fixed faster.
 

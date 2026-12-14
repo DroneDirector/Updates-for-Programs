@@ -1,8 +1,8 @@
 {
   "app": "Relay Vault Pro",
-  "version": "1.0.135",
+  "version": "1.0.136",
   "date": "2026-12-14",
-  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/relayvault-1.0.135/RelayVaultPro-1.0.135.apk",
-  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/relayvault-1.0.135/RelayVaultPro-Setup-1.0.135.exe",
-  "notes": "- Better crash reports: if the app closes unexpectedly, the reason is reported straight away, including crashes deep inside Android, so problems can be found and fixed faster."
+  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/relayvault-1.0.136/RelayVaultPro-1.0.136.apk",
+  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/relayvault-1.0.136/RelayVaultPro-Setup-1.0.136.exe",
+  "notes": "- Fixed: the app could close when you opened the remote screen, before the PC had sent its screen size."
 }
