@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+## 1.0.137 (2026-12-14)
+- **3D viewer in the File Explorer**: tap an OBJ, FBX, 3DS, glTF/GLB, STL, DAE, PLY or 3MF file to see it in 3D, with its textures, materials and animations. Turn it with one finger, zoom with two, and use the buttons for reset, auto-rotate, wireframe, textures on/off, grid and a light background.
+- When you open a 3D file you choose: **stream it from the PC** (opens right away), or **download it to this phone first** (the model and its textures are saved in Relay Vault Pro, with percentages) and then open that copy. Textures are found next to the model even when the model remembers a path from another PC.
+- **3D models on this phone**: the new cube button in the File Explorer lists the downloaded models. Open them any time, also offline, or remove them.
+
 ## 1.0.136 (2026-12-14)
 - Fixed: the app could close when you opened the remote screen, before the PC had sent its screen size.
 
