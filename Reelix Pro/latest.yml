@@ -1,8 +1,8 @@
-version: 3.14.6
+version: 3.14.7
 files:
-  - url: https://github.com/DroneDirector/AlcorCut-Pro-Windows/releases/download/reelix-pro-v3.14.6/Reelix-Pro-Setup-3.14.6.exe
-    sha512: O7IV+1pC8W55yNVBZiFnk63qwwI0SL9gz2/PuLTAXJ8LdySqNfizQo0lstRE7ZieIurFtrIqzKSPmtDqox7FNQ==
-    size: 226772556
-path: https://github.com/DroneDirector/AlcorCut-Pro-Windows/releases/download/reelix-pro-v3.14.6/Reelix-Pro-Setup-3.14.6.exe
-sha512: O7IV+1pC8W55yNVBZiFnk63qwwI0SL9gz2/PuLTAXJ8LdySqNfizQo0lstRE7ZieIurFtrIqzKSPmtDqox7FNQ==
-releaseDate: '2026-12-10T14:01:54.499Z'
+  - url: https://github.com/DroneDirector/AlcorCut-Pro-Windows/releases/download/reelix-pro-v3.14.7/Reelix-Pro-Setup-3.14.7.exe
+    sha512: CALiYlHPSoSl8iSgsXelLep6L9Dyo6hIhZ2AwmnmrF85TyDmBxYZdglzeumV4g6jLb/Z0Hw1+9O280ORW3YXug==
+    size: 226777406
+path: https://github.com/DroneDirector/AlcorCut-Pro-Windows/releases/download/reelix-pro-v3.14.7/Reelix-Pro-Setup-3.14.7.exe
+sha512: CALiYlHPSoSl8iSgsXelLep6L9Dyo6hIhZ2AwmnmrF85TyDmBxYZdglzeumV4g6jLb/Z0Hw1+9O280ORW3YXug==
+releaseDate: '2026-12-14T10:03:35.764Z'
