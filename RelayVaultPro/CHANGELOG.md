@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+## 1.0.135 (2026-12-14)
+- Better crash reports: if the app closes unexpectedly, the reason is reported straight away, including crashes deep inside Android, so problems can be found and fixed faster.
+
 ## 1.0.134 (2026-12-13)
 - **Win touch**: a third control mode where your fingers work like a real Windows touchscreen. Pinch-zoom inside apps, swipe photos and use Windows touch gestures (needs Windows 10 October 2018 update or newer).
 - **Pen with pressure**: a stylus on the tablet works as a Windows pen with pressure, the eraser end and the barrel button. Palm rejection ignores your hand while you draw (Settings).
