@@ -1,6 +1,16 @@
 # Ledgerly Pro changelog
 
 ## Unreleased
+- VAT returns and tax returns: print (network printer), save as PDF or save as picture. Signature on the form: blank, your name in normal letters, or in handwriting.
+- TAKS tax return (form S01) for every year on the official form, with the year, the deadline and the children's birth year changing by themselves. The running year is filled in live — every new sale or expense updates it.
+- VAT returns are filled in live too: the running quarter shows the numbers so far.
+- Tax country & forms (Settings): the Faroe Islands (TAKS) is the default with both forms built in. Pick another country to see its tax department, upload its VAT form and its yearly form (PDF or photo) — the app reads them, finds the boxes and fills in your numbers; any box can be moved.
+- TAKS VAT returns (form M03): every quarter of every year filled in automatically from your invoices and expenses on the official TAKS form — view, share, print or save. Shows the deadline for each quarter; fuel tax (6) can be entered by hand; the DKK 250 fee can be turned off if you submit on Vinnugluggin.
+- Accountant package (Reports → Accountant package): one zip for a whole year or any quarter (Q1–Q4), with the VAT and profit & loss report, every invoice and credit note as PDF, spreadsheets, and all receipt photos
+- Home screen widget: now also shows this month's income, and has "New invoice" and "New expense" buttons
+- Weekly summary (Settings → E-mail, off by default): every Monday an e-mail to yourself with last week's money received, invoices sent and expenses, what's outstanding and overdue, and what's due this week. "Send this week's summary now" lets you see it straight away
+- Attachments on invoices: add photos, drawings, timesheets or PDFs when editing an invoice, and they're added as extra pages at the end of its PDF
+- Google Play version: every release also builds a Google Play version (.aab) that updates through Google Play, as Play requires. The normal APK keeps its own updater as before
 - Two-step verification (Settings → Security & privacy → Two-step verification, off by default) now gives you a QR code to scan, and works with Google Authenticator, Microsoft Authenticator, Authy, 1Password, Bitwarden, Proton Pass, Apple Passwords and any other authenticator app. When you turn it on you get 9 one-time backup codes to copy, save or share. If you lose your authenticator app, sign in with your password and a backup code; two-step verification is then switched off so you can set it up again. You can make 9 new codes at any time, which stops the old ones from working
 - Updates: a new version is found straight after it's published. Before, GitHub's download servers could show the old version for up to 5 minutes
 - About (Settings → Updates): shows only the version number, without the build number
