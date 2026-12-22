@@ -1,17 +1,22 @@
 {
   "app": "Redigo Pro",
-  "version": "1.0.2",
-  "code": 2,
+  "version": "1.0.4",
+  "code": 4,
   "date": "2026-12-22",
-  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/redigo-1.0.2/RedigoPro-1.0.2.apk",
-  "size": 21479089,
-  "sha256": "02ce87e3d8d4b9941f5cf4999bd480bb22512f081e501de4194591e67a3a2b45",
+  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/redigo-1.0.4/RedigoPro-1.0.4.apk",
+  "size": 21561245,
+  "sha256": "27b033e5038bf43c17e0f7e768bb0c3868a8514a86ccc7c1db2f16eceeb6986a",
   "deltas": [
     {
       "from": 1,
-      "url": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/redigo-1.0.2/RedigoPro-1.0.1-to-1.0.2.delta",
-      "size": 4407682
+      "url": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/redigo-1.0.4/RedigoPro-1.0.1-to-1.0.4.delta",
+      "size": 4583838
+    },
+    {
+      "from": 2,
+      "url": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/redigo-1.0.4/RedigoPro-1.0.2-to-1.0.4.delta",
+      "size": 4583088
     }
   ],
-  "notes": "- **Templates show what you get**: every template is shown as its real page, with its own fonts, colours and tables. Tap one to see all its pages, then choose \"Use this template\".\n- **14 new templates**: CV with side bar, job application, invitation, project plan, company letter, assignment, lab report, study notes, timetable, book report, storyboard, book, flyer and menu. Every category now has seven.\n- **Removing a file from the list** now asks if you are sure. Deleting a draft warns that it can't be brought back.\n- **Power button** next to the settings gear: closes Redigo Pro completely.\n- **After an update** the old version is closed completely, so \"Open\" always starts the new one. If a document is open, you are asked to save it first."
+  "notes": "- **App in five languages**: English, Føroyskt, Dansk, Español and Français (Settings → Language). It follows the phone by itself.\n- **Change how the app looks**: seven themes, any colour, text size, corners and three start screens (Settings → Appearance).\n- **Several documents at once** in tabs, and two side by side on tablets.\n- **Read aloud**, now with a player: pause, sentence by sentence, speed and voice. The sentence being read is marked in documents and PDFs.\n- **Hold and drag**: hold a picture, shape, chart or signature and drag it exactly where you want it. Works in documents and PDFs, also for pictures that are already in a PDF, and to another page. Tables have a grip, and PDF pages can be dragged into order.\n- **Moving arrows** at the left and right show when there is more to the side. Tap to slide.\n- **My own templates** and **text blocks** for texts you use often.\n- **App lock** with fingerprint, face or the phone's PIN.\n- **Backup and restore** of drafts, versions, templates and settings.\n- **Certificate signatures** in PDFs, and a check that shows if a signed PDF was changed.\n- **Compare two documents**: differences are shown as tracked changes.\n- **Newspaper columns**, two to four, also from and to Word files.\n- **Password-protected Word files** can be opened and made.\n- **Shortcuts**: hold the app icon for New document, Open, Scan and Templates.\n- **Error log** you can look at and send yourself.\n- **Splash screen can be turned off**: Settings → Appearance → Show the splash screen."
 }
