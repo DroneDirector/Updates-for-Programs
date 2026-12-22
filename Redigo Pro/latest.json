@@ -1,0 +1,11 @@
+{
+  "app": "Redigo Pro",
+  "version": "1.0.1",
+  "code": 1,
+  "date": "2026-12-22",
+  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/redigo-1.0.1/RedigoPro-1.0.1.apk",
+  "size": 21473473,
+  "sha256": "f92b551a031d7f24e0e7ab03c372921210cf59e2441243302d0eead554eba64b",
+  "deltas": [],
+  "notes": "- **New name: Redigo Pro.** It installs as a new app; save drafts from the old one first, then uninstall it.\n- **New icon and splash screen**: an R with a pen nib, to match the name."
+}
