@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+## 1.0.2 (2026-12-22)
+- **Templates show what you get**: every template is shown as its real page, with its own fonts, colours and tables. Tap one to see all its pages, then choose "Use this template".
+- **14 new templates**: CV with side bar, job application, invitation, project plan, company letter, assignment, lab report, study notes, timetable, book report, storyboard, book, flyer and menu. Every category now has seven.
+- **Removing a file from the list** now asks if you are sure. Deleting a draft warns that it can't be brought back.
+- **Power button** next to the settings gear: closes Redigo Pro completely.
+- **After an update** the old version is closed completely, so "Open" always starts the new one. If a document is open, you are asked to save it first.
+
 ## 1.0.1 (2026-12-22)
 - **New name: Redigo Pro.** It installs as a new app; save drafts from the old one first, then uninstall it.
 - **New icon and splash screen**: an R with a pen nib, to match the name.
