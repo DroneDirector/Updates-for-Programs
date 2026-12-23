@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+## 1.0.140 (2026-12-23)
+- **Walk-away lock** (on/off in Settings → Automations): your PC locks by itself when you walk away with your phone. The phone sends a small Bluetooth signal that changes every minute, and only your paired PCs recognise it. Choose how far (about 2, 5 or 10 m) and how long to wait (8 s to 1 min). Needs Bluetooth on the PC.
+- **Wake when you get home** (on/off in Settings → Automations): when your phone joins the Wi-Fi where your PC is, the PC wakes up, so it's ready when you sit down. At most once per half hour, and only when arriving.
+- **Voice commands**: tap the microphone on the Home screen and say "shut down the PC", "open Spotify", "volume 30", "how hot is it", "how's my PC", "lock", "wake" or "run routine Gaming". The answer is spoken back.
+- **NFC tags**: write an action (wake, lock, sleep, screen off, restart, shut down, remote screen) on a cheap NFC sticker in Settings → Automations. Tapping your phone on it does that action.
+- **App icon shortcuts**: long-press the Relay Vault Pro icon for Remote screen, Wake PC, Lock PC and Voice command, or drag them onto your home screen.
+- **Watch app (Wear OS)**: wake, lock, sleep, screen off, status, temperature and media controls from your wrist. It talks to your PC through your phone. It's published as a separate file (RelayVaultWatch) in its own release.
+
 ## 1.0.139 (2026-12-23)
 - **Update from the lock screen**: when a new version is ready, the PIN / pattern / fingerprint screen shows it with an Update now button, so you can update without unlocking first (with a percentage while it downloads).
 
