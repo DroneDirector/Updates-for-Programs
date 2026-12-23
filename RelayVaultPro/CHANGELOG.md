@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+## 1.0.139 (2026-12-23)
+- **Update from the lock screen**: when a new version is ready, the PIN / pattern / fingerprint screen shows it with an Update now button, so you can update without unlocking first (with a percentage while it downloads).
+
 ## 1.0.138 (2026-12-23)
 - Fixed: the app could crash on start (and Android suggested clearing the cache, which didn't help) when the same PC had ended up in the list twice. Doubles are now removed automatically, and widgets starting at the same moment can't create them anymore.
 
