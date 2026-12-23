@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+## 1.0.138 (2026-12-23)
+- Fixed: the app could crash on start (and Android suggested clearing the cache, which didn't help) when the same PC had ended up in the list twice. Doubles are now removed automatically, and widgets starting at the same moment can't create them anymore.
+
 ## 1.0.137 (2026-12-14)
 - **3D viewer in the File Explorer**: tap an OBJ, FBX, 3DS, glTF/GLB, STL, DAE, PLY or 3MF file to see it in 3D, with its textures, materials and animations. Turn it with one finger, zoom with two, and use the buttons for reset, auto-rotate, wireframe, textures on/off, grid and a light background.
 - When you open a 3D file you choose: **stream it from the PC** (opens right away), or **download it to this phone first** (the model and its textures are saved in Relay Vault Pro, with percentages) and then open that copy. Textures are found next to the model even when the model remembers a path from another PC.
