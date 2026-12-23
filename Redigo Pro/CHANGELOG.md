@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 1.0.5 (2026-12-23)
+- **Old Word files (.doc)**: files from Word 97–2003 open with their text, styles, tables, lists, pictures, headers, notes and comments, and can be edited. Save or share as .doc under ⋮ → Save as.
+- **Rich Text (.rtf)** files now open with tables, lists, pictures, colours and headers too.
+
 ## 1.0.4 (2026-12-22)
 - **App in five languages**: English, Føroyskt, Dansk, Español and Français (Settings → Language). It follows the phone by itself.
 - **Change how the app looks**: seven themes, any colour, text size, corners and three start screens (Settings → Appearance).
