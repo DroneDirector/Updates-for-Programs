@@ -2,6 +2,19 @@
 
 ## Unreleased
 
+## 1.0.6 (2026-12-24)
+- **Spelling check** with built-in dictionaries for English, Danish, Faroese, Spanish and French. Red lines under unknown words, tap for suggestions, or check the whole document under Review → Spelling. Add your own words.
+- **Search inside documents**: the search on the start screen finds words in the text of your documents and PDFs, and jumps to them.
+- **Folders and colour tags** for the files on the start screen.
+- **Invoices**: remembers customers and products, gives each invoice the next number, works out VAT, keeps track of what is paid, and makes quotations and credit notes.
+- **Sections**: portrait and landscape pages in the same document, with their own margins, columns, header and footer (Layout → New section).
+- **Diagrams**: steps, organisation charts, timelines, cycles, pyramids, mind maps and more, made from a simple list (Insert → Diagram).
+- **OpenDocument (.odt)** files open and save.
+- **Many PDFs at once**: join, shrink, watermark, number, turn or lock a whole pile of files.
+- **Keyboard and pen**: shortcuts (F1 shows them), zoom with Ctrl and the mouse wheel, pen pressure in PDFs, and your hand can rest on the screen while you write.
+- **E-books (.epub)** with cover, chapters and contents.
+- Shapes, charts and more messages are now translated too.
+
 ## 1.0.5 (2026-12-23)
 - **Old Word files (.doc)**: files from Word 97–2003 open with their text, styles, tables, lists, pictures, headers, notes and comments, and can be edited. Save or share as .doc under ⋮ → Save as.
 - **Rich Text (.rtf)** files now open with tables, lists, pictures, colours and headers too.

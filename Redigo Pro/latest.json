@@ -1,27 +1,27 @@
 {
   "app": "Redigo Pro",
-  "version": "1.0.5",
-  "code": 5,
-  "date": "2026-12-23",
-  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/redigo-1.0.5/RedigoPro-1.0.5.apk",
-  "size": 21583861,
-  "sha256": "2e52538e9e256c4c01b0202e7b87f7c941e5803ac4ab7ac5856629977c899e9a",
+  "version": "1.0.6",
+  "code": 6,
+  "date": "2026-12-24",
+  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/redigo-1.0.6/RedigoPro-1.0.6.apk",
+  "size": 24056762,
+  "sha256": "81e0cd21bc62b6e246412c203e5d434d750004d075426ef839c54b3ffaef0082",
   "deltas": [
     {
-      "from": 2,
-      "url": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/redigo-1.0.5/RedigoPro-1.0.2-to-1.0.5.delta",
-      "size": 4607243
+      "from": 5,
+      "url": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/redigo-1.0.6/RedigoPro-1.0.5-to-1.0.6.delta",
+      "size": 3725899
     },
     {
       "from": 4,
-      "url": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/redigo-1.0.5/RedigoPro-1.0.4-to-1.0.5.delta",
-      "size": 1213584
+      "url": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/redigo-1.0.6/RedigoPro-1.0.4-to-1.0.6.delta",
+      "size": 3725990
     },
     {
-      "from": 1,
-      "url": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/redigo-1.0.5/RedigoPro-1.0.1-to-1.0.5.delta",
-      "size": 4607330
+      "from": 2,
+      "url": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/redigo-1.0.6/RedigoPro-1.0.2-to-1.0.6.delta",
+      "size": 7080927
     }
   ],
-  "notes": "- **Old Word files (.doc)**: files from Word 97–2003 open with their text, styles, tables, lists, pictures, headers, notes and comments, and can be edited. Save or share as .doc under ⋮ → Save as.\n- **Rich Text (.rtf)** files now open with tables, lists, pictures, colours and headers too."
+  "notes": "- **Spelling check** with built-in dictionaries for English, Danish, Faroese, Spanish and French. Red lines under unknown words, tap for suggestions, or check the whole document under Review → Spelling. Add your own words.\n- **Search inside documents**: the search on the start screen finds words in the text of your documents and PDFs, and jumps to them.\n- **Folders and colour tags** for the files on the start screen.\n- **Invoices**: remembers customers and products, gives each invoice the next number, works out VAT, keeps track of what is paid, and makes quotations and credit notes.\n- **Sections**: portrait and landscape pages in the same document, with their own margins, columns, header and footer (Layout → New section).\n- **Diagrams**: steps, organisation charts, timelines, cycles, pyramids, mind maps and more, made from a simple list (Insert → Diagram).\n- **OpenDocument (.odt)** files open and save.\n- **Many PDFs at once**: join, shrink, watermark, number, turn or lock a whole pile of files.\n- **Keyboard and pen**: shortcuts (F1 shows them), zoom with Ctrl and the mouse wheel, pen pressure in PDFs, and your hand can rest on the screen while you write.\n- **E-books (.epub)** with cover, chapters and contents.\n- Shapes, charts and more messages are now translated too."
 }
