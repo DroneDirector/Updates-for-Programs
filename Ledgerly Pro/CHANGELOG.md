@@ -1,6 +1,10 @@
 # Ledgerly Pro changelog
 
 ## Unreleased
+- A small "Protect your account" tip on Home recommends two-step verification (with backup codes) and Help from Pixel Norma until they're on — with Take me there and Don't show again.
+- Fixed: turning on "Help from Pixel Norma if I'm locked out" failed with a security error.
+
+## 1.0.82 (PC 1.0.73) — 25 December 2026
 - Backup to the Ledgerly server (EU, Ireland): full encrypted backups of all your data, the 5 newest kept, restore or delete from the app — with a short note on how safe it is. Automatic daily backup can go to the server too (works on every Android phone and PC).
 - Help if you're locked out: turn on the rescue key and your key is split in two — a rescue code you keep and a locked half on the server. Support can release the server half for 24 hours after checking it's you; support never sees your data.
 - Security-question recovery now locks for 1 hour, then 1 day, then 1 week after repeated wrong answers, and you're told the next time you open the app if support or a reset changed your account.
