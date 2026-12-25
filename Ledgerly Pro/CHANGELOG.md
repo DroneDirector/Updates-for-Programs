@@ -1,6 +1,13 @@
 # Ledgerly Pro changelog
 
 ## Unreleased
+- Backup to the Ledgerly server (EU, Ireland): full encrypted backups of all your data, the 5 newest kept, restore or delete from the app — with a short note on how safe it is. Automatic daily backup can go to the server too (works on every Android phone and PC).
+- Help if you're locked out: turn on the rescue key and your key is split in two — a rescue code you keep and a locked half on the server. Support can release the server half for 24 hours after checking it's you; support never sees your data.
+- Security-question recovery now locks for 1 hour, then 1 day, then 1 week after repeated wrong answers, and you're told the next time you open the app if support or a reset changed your account.
+- Privacy & security page explaining what is stored and where.
+- Danish and Faroese texts for all the new screens.
+
+## 1.0.79 (PC 1.0.70) — 25 December 2026
 - Deadlines: VAT, tax return, invoices, bills and loan payments in one list, with phone notifications 7 days before, a couple of days before and on the day.
 - Customer portal (on/off, off by default): one link per customer with all their invoices and quotes as PDFs and how to pay.
 - Accept quotes online (on/off, off by default): send a quote as a link; when the customer accepts with their name it becomes an invoice by itself.
