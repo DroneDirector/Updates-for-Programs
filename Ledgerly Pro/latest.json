@@ -1,37 +1,37 @@
 {
   "phone": {
-    "version": "1.0.76",
-    "code": 76,
-    "title": "Ledgerly Pro 1.0.76",
+    "version": "1.0.79",
+    "code": 79,
+    "title": "Ledgerly Pro 1.0.79",
     "notes": "",
-    "file": "Ledgerly-1.0.76.apk",
-    "size": 11565039,
-    "sha256": "c0d8ec73f7a0930f1e1fc196903b57826d807cefcb52dd603cd9a415839206c1",
+    "file": "Ledgerly-1.0.79.apk",
+    "size": 11778031,
+    "sha256": "95da9a870678c438fa2123c4abd7e9e25072b9dc73418950145a81430c4fa531",
     "deltas": [
       {
-        "from": 64,
-        "file": "Ledgerly-1.0.64-to-1.0.76.delta",
-        "size": 9075521
-      },
-      {
         "from": 71,
-        "file": "Ledgerly-1.0.71-to-1.0.76.delta",
-        "size": 4120916
+        "file": "Ledgerly-1.0.71-to-1.0.79.delta",
+        "size": 5385916
       },
       {
         "from": 73,
-        "file": "Ledgerly-1.0.73-to-1.0.76.delta",
-        "size": 4113240
+        "file": "Ledgerly-1.0.73-to-1.0.79.delta",
+        "size": 5386680
+      },
+      {
+        "from": 76,
+        "file": "Ledgerly-1.0.76-to-1.0.79.delta",
+        "size": 5385414
       }
     ]
   },
   "pc": {
-    "version": "1.0.67",
-    "code": 67,
-    "title": "Ledgerly Pro for Windows 1.0.67",
+    "version": "1.0.70",
+    "code": 70,
+    "title": "Ledgerly Pro for Windows 1.0.70",
     "notes": "",
-    "file": "Ledgerly-PC-1.0.67.msi",
-    "size": 69191848,
-    "sha256": "659476a50dd00fd598d7a0c956482a635a077aac6ede9468ff155450966f1d93"
+    "file": "Ledgerly-PC-1.0.70.msi",
+    "size": 69666984,
+    "sha256": "8be7ba0a097957d703f3bf46104f451caf2eec1005959a90229e1486d36d39b2"
   }
 }

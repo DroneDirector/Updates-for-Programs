@@ -1,6 +1,27 @@
 # Ledgerly Pro changelog
 
 ## Unreleased
+- Deadlines: VAT, tax return, invoices, bills and loan payments in one list, with phone notifications 7 days before, a couple of days before and on the day.
+- Customer portal (on/off, off by default): one link per customer with all their invoices and quotes as PDFs and how to pay.
+- Accept quotes online (on/off, off by default): send a quote as a link; when the customer accepts with their name it becomes an invoice by itself.
+- Smart categories: a supplier gets the category it had last time. Duplicate warning when the same receipt seems to be entered twice.
+- Private withdrawals & deposits, Loans (interest booked as expense, balance left) and Vehicles (fuel, service, odometer, cost per km).
+- Payroll: employees and salary slips with Faroese A-tax, ALS, parental benefits, AM, health insurance, broadcast licence and pension (2026 rates, editable); book as expense.
+- Travel allowance and home office calculators that book the deduction.
+- Archive with search across all years, and a warning before deleting anything that must be kept for 5 years.
+- Automatic daily backup into a folder you choose (e.g. Google Drive or OneDrive), encrypted, one file per weekday.
+- Revenue goal, this year against last year and unusual-expense alerts.
+- Gift cards (sell and use on invoices), packages (several lines in one tap), card statement import (match card payments with receipts), and stock value on 31 December.
+- Asset register: equipment written off over several years (month by month); the tax return uses the depreciation (line 241/341) instead of the full cost.
+- Tax reserve: how much to keep aside for VAT and income tax right now, month by month.
+- Cash-flow forecast page: money coming in and going out over 30/60/90 days, with a curve.
+- Bank reconciliation: set a starting balance, tick off the lines you see on the bank statement and see the difference.
+- Year-end checklist and Monthly close: step-by-step checks (receipts, drafts, bank, VAT, assets, loss carried forward, tax return, locking).
+- Budgets per expense category, with bars and "over budget" on Home.
+- Customers can have their own prices and a standing discount; suppliers get bank details, "Spent in total" and where the numbers come from.
+- "Paid with my own money" on expenses, and a page showing what the company owes you.
+- Export to spreadsheet (CSV) on Expenses and on every "Where the numbers come from" page.
+- The widget shows overdue invoices in a stronger red.
 - Back button in the green header on every page you've come to from another page — it takes you back to where you were.
 - The close button (power), search and sync now sit in the green header on every page, not only on Home.
 - "Where the numbers come from": fold out a list of the invoices, credit notes and expenses behind every number — on each VAT quarter, the tax return, Reports (VAT and profit & loss), Expenses and each customer's "Earned in total". Tap a line to open it; long lists can be opened on a separate page.

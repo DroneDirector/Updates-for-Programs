@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Invoices</title>
+<style>
+  :root { --navy:#0f2a44; --teal:#14b8a6; --rose:#e11d48; --green:#16a34a; --bg:#f4f7fa; --card:#fff; --muted:#5b6b7c; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background:var(--bg); color:#102030; }
+  header { background: linear-gradient(135deg, #0f2a44, #134e5e); color:#fff; padding:28px 20px 34px; border-radius:0 0 28px 28px; }
+  header h1 { margin:0; font-size:24px; } header p { margin:6px 0 0; opacity:.8; }
+  main { max-width:760px; margin:-18px auto 40px; padding:0 14px; }
+  .card { background:var(--card); border-radius:18px; padding:18px; margin-bottom:14px; box-shadow:0 2px 10px rgba(15,42,68,.07); }
+  .row { display:flex; justify-content:space-between; gap:10px; align-items:center; padding:10px 0; border-bottom:1px solid #eef2f5; }
+  .row:last-child { border-bottom:none; }
+  .muted { color:var(--muted); font-size:14px; }
+  .amt { font-weight:700; white-space:nowrap; }
+  .due { color:var(--rose); } .paid { color:var(--green); }
+  a.btn, button { display:inline-block; background:var(--navy); color:#fff; border:none; border-radius:12px; padding:11px 16px; font-size:15px; text-decoration:none; cursor:pointer; }
+  a.light { background:#e8eef4; color:var(--navy); padding:7px 12px; font-size:14px; }
+  input, textarea { width:100%; padding:12px; border:1px solid #cfd8e1; border-radius:12px; font-size:16px; margin:6px 0 12px; font-family:inherit; }
+  table { width:100%; border-collapse:collapse; } td, th { padding:8px 4px; text-align:left; border-bottom:1px solid #eef2f5; } td.r, th.r { text-align:right; }
+  .pay { white-space:pre-wrap; background:#f1f7f6; border-radius:12px; padding:12px; font-size:14px; }
+  .ok { background:#e9f8ef; color:#14532d; border-radius:12px; padding:14px; font-weight:600; }
+  .err { color:var(--rose); }
+</style>
+</head>
+<body>
+<header><h1 id="title">Loading…</h1><p id="sub"></p></header>
+<main id="main"></main>
+<script>
+const API = "https://gizolpvotbczrrtawbkj.supabase.co/functions/v1/ledgerly-portal";
+const t = new URLSearchParams(location.search).get("t") || "";
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const money = (v, c) => new Intl.NumberFormat("da-DK", { minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(v || 0) + " " + esc(c || "");
+const pdf = i => `${API}?t=${encodeURIComponent(t)}&d=${i}`;
+const main = document.getElementById("main");
+function company(c) {
+  return `<div class="card"><b>${esc(c.name)}</b><div class="muted">${esc(c.address).replace(/\n/g, "<br>")}</div>
+    <div class="muted">${[c.email, c.phone, c.taxId ? "V-tal / VAT " + c.taxId : ""].filter(Boolean).map(esc).join(" · ")}</div></div>`;
+}
+function portal(p) {
+  document.title = p.company.name;
+  document.getElementById("title").textContent = p.company.name;
+  document.getElementById("sub").textContent = p.customer ? "Documents for " + p.customer : "";
+  const open = p.docs.filter(d => d.balance > 0.005);
+  let h = "";
+  if (open.length) {
+    const cur = open[0].currency;
+    h += `<div class="card"><div class="muted">To pay</div><div style="font-size:28px;font-weight:800">${money(open.reduce((a, d) => a + d.balance, 0), cur)}</div></div>`;
+  }
+  h += `<div class="card"><b>Invoices and documents</b>`;
+  for (const d of p.docs) {
+    h += `<div class="row"><div><b>${esc(d.type)} ${esc(d.number)}</b><div class="muted">${esc(d.date)}${d.balance > 0.005 ? " · due " + esc(d.due) : ""} · ${esc(d.status)}</div></div>
+      <div style="text-align:right"><div class="amt ${d.balance > 0.005 ? (d.overdue ? "due" : "") : "paid"}">${money(d.balance > 0.005 ? d.balance : d.total, d.currency)}</div>
+      <a class="btn light" href="${pdf(d.i)}" target="_blank" rel="noopener">PDF</a></div></div>`;
+    if (d.pay) h += `<div class="pay">${esc(d.pay)}</div>`;
+  }
+  h += `</div>` + company(p.company) + `<p class="muted" style="text-align:center">Updated ${esc(p.updated)}</p>`;
+  main.innerHTML = h;
+}
+function quote(p, acceptedAt, acceptedName) {
+  const d = p.doc;
+  document.title = `${d.type} ${d.number}`;
+  document.getElementById("title").textContent = `${d.type} ${d.number}`;
+  document.getElementById("sub").textContent = `${p.company.name}${p.customer ? " → " + p.customer : ""}`;
+  let h = `<div class="card"><table><tr><th>Description</th><th class="r">Qty</th><th class="r">Price</th><th class="r">Amount</th></tr>`;
+  for (const l of d.lines) h += `<tr><td>${esc(l.d)}</td><td class="r">${esc(l.q)} ${esc(l.u)}</td><td class="r">${money(l.p, "")}</td><td class="r">${money(l.n, "")}</td></tr>`;
+  h += `</table><div class="row"><span>Total excl. VAT</span><span class="amt">${money(d.subtotal, d.currency)}</span></div>
+        <div class="row"><span><b>Total</b></span><span class="amt">${money(d.total, d.currency)}</span></div>
+        <div class="muted">Date ${esc(d.date)} · valid until ${esc(d.due)}</div>
+        ${d.notes ? `<p class="muted">${esc(d.notes)}</p>` : ""}
+        <p><a class="btn light" href="${pdf(0)}" target="_blank" rel="noopener">Open as PDF</a></p></div>`;
+  if (acceptedAt) {
+    h += `<div class="card ok">✓ Accepted by ${esc(acceptedName)} on ${new Date(acceptedAt).toLocaleDateString()}</div>`;
+  } else {
+    h += `<div class="card"><b>Accept this ${esc(d.type.toLowerCase())}</b>
+      <p class="muted">By writing your name and pressing Accept you agree to the ${esc(d.type.toLowerCase())} above.</p>
+      <label>Your full name<input id="nm" autocomplete="name"></label>
+      <label>Message (optional)<textarea id="nt" rows="2"></textarea></label>
+      <label style="display:flex;gap:8px;align-items:center"><input type="checkbox" id="ag" style="width:auto;margin:0"> I accept the ${esc(d.type.toLowerCase())} and its terms</label><br>
+      <button id="go">Accept</button> <span id="msg" class="err"></span></div>`;
+  }
+  h += company(p.company);
+  main.innerHTML = h;
+  const go = document.getElementById("go");
+  if (go) go.onclick = async () => {
+    const name = document.getElementById("nm").value.trim(), msg = document.getElementById("msg");
+    if (name.length < 2) { msg.textContent = "Write your name."; return; }
+    if (!document.getElementById("ag").checked) { msg.textContent = "Tick the box to accept."; return; }
+    go.disabled = true; go.textContent = "Sending…";
+    try {
+      const r = await fetch(API, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ t, name, note: document.getElementById("nt").value }) });
+      const j = await r.json();
+      if (!r.ok) throw new Error(j.error || "Failed");
+      quote(p, j.accepted_at, j.accepted_name);
+    } catch (e) { go.disabled = false; go.textContent = "Accept"; msg.textContent = e.message; }
+  };
+}
+(async () => {
+  try {
+    const r = await fetch(`${API}?t=${encodeURIComponent(t)}`);
+    const j = await r.json();
+    if (!r.ok) throw new Error(j.error || "Link not found");
+    if (j.kind === "quote") quote(j.payload, j.accepted_at, j.accepted_name); else portal(j.payload);
+  } catch (e) {
+    document.getElementById("title").textContent = "Link not found";
+    main.innerHTML = `<div class="card">This link doesn't work any more. Ask the sender for a new one.</div>`;
+  }
+})();
+</script>
+</body>
+</html>
