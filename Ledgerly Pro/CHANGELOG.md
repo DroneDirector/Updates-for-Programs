@@ -1,6 +1,10 @@
 # Ledgerly Pro changelog
 
 ## Unreleased
+- One side menu: the blue menu is now hidden by default — press ☰ to slide it out. It has every part of the app (everything from the old grey menu), and the grey menu is gone.
+- Shorter name in the side menu: "Cash flow" instead of "Cash-flow forecast", so the menu isn't so wide.
+
+## 1.0.85 (PC 1.0.76) — 25 December 2026
 - A small "Protect your account" tip on Home recommends two-step verification (with backup codes) and Help from Pixel Norma until they're on — with Take me there and Don't show again.
 - Fixed: turning on "Help from Pixel Norma if I'm locked out" failed with a security error.
 
