@@ -1,8 +1,8 @@
 {
   "app": "Relay Vault Pro",
-  "version": "1.0.140",
-  "date": "2026-12-23",
-  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/relayvault-1.0.140/RelayVaultPro-1.0.140.apk",
-  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/relayvault-1.0.140/RelayVaultPro-Setup-1.0.140.exe",
-  "notes": "- **Walk-away lock** (on/off in Settings \u2192 Automations): your PC locks by itself when you walk away with your phone. The phone sends a small Bluetooth signal that changes every minute, and only your paired PCs recognise it. Choose how far (about 2, 5 or 10 m) and how long to wait (8 s to 1 min). Needs Bluetooth on the PC.\n- **Wake when you get home** (on/off in Settings \u2192 Automations): when your phone joins the Wi-Fi where your PC is, the PC wakes up, so it's ready when you sit down. At most once per half hour, and only when arriving.\n- **Voice commands**: tap the microphone on the Home screen and say \"shut down the PC\", \"open Spotify\", \"volume 30\", \"how hot is it\", \"how's my PC\", \"lock\", \"wake\" or \"run routine Gaming\". The answer is spoken back.\n- **NFC tags**: write an action (wake, lock, sleep, screen off, restart, shut down, remote screen) on a cheap NFC sticker in Settings \u2192 Automations. Tapping your phone on it does that action.\n- **App icon shortcuts**: long-press the Relay Vault Pro icon for Remote screen, Wake PC, Lock PC and Voice command, or drag them onto your home screen.\n- **Watch app (Wear OS)**: wake, lock, sleep, screen off, status, temperature and media controls from your wrist. It talks to your PC through your phone. It's published as a separate file (RelayVaultWatch) in its own release."
+  "version": "1.0.141",
+  "date": "2026-12-25",
+  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/relayvault-1.0.141/RelayVaultPro-1.0.141.apk",
+  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/relayvault-1.0.141/RelayVaultPro-Setup-1.0.141.exe",
+  "notes": "- Fixed: the PC's sound on the remote screen could stay silent:\n  - after you switched the PC to other speakers, a headset or a TV (the sound now follows to the new output, also when a Bluetooth headset turns off);\n  - with \"Sign-in and lock screen from the phone\" turned on (the sound is now always taken from your own Windows account, not from the sign-in helper);\n  - when the PC was already capturing sound for a recording, so the phone's speaker didn't start."
 }

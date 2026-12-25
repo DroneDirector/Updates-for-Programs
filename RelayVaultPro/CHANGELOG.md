@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## 1.0.141 (2026-12-25)
+- Fixed: the PC's sound on the remote screen could stay silent:
+  - after you switched the PC to other speakers, a headset or a TV (the sound now follows to the new output, also when a Bluetooth headset turns off);
+  - with "Sign-in and lock screen from the phone" turned on (the sound is now always taken from your own Windows account, not from the sign-in helper);
+  - when the PC was already capturing sound for a recording, so the phone's speaker didn't start.
+
 ## 1.0.140 (2026-12-23)
 - **Walk-away lock** (on/off in Settings → Automations): your PC locks by itself when you walk away with your phone. The phone sends a small Bluetooth signal that changes every minute, and only your paired PCs recognise it. Choose how far (about 2, 5 or 10 m) and how long to wait (8 s to 1 min). Needs Bluetooth on the PC.
 - **Wake when you get home** (on/off in Settings → Automations): when your phone joins the Wi-Fi where your PC is, the PC wakes up, so it's ready when you sit down. At most once per half hour, and only when arriving.
