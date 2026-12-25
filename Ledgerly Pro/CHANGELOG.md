@@ -1,6 +1,9 @@
 # Ledgerly Pro changelog
 
 ## Unreleased
+- "Where the numbers come from": fold out a list of the invoices, credit notes and expenses behind every number — on each VAT quarter, the tax return, Reports (VAT and profit & loss), Expenses and each customer's "Earned in total". Tap a line to open it; long lists can be opened on a separate page.
+
+## 1.0.71 (PC 1.0.62) — 15 December 2026
 - VAT returns and tax returns: print (network printer), save as PDF or save as picture. Signature on the form: blank, your name in normal letters, or in handwriting.
 - TAKS tax return (form S01) for every year on the official form, with the year, the deadline and the children's birth year changing by themselves. The running year is filled in live — every new sale or expense updates it.
 - VAT returns are filled in live too: the running quarter shows the numbers so far.
