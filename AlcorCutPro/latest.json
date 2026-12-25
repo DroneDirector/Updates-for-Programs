@@ -1,0 +1,8 @@
+{
+  "app": "AlcorCut Pro",
+  "version": "1.0.827",
+  "date": "2026-12-25",
+  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/alcorcutpro-1.0.827/AlcorCutPro-ARM-1.0.827.apk",
+  "apk32": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/alcorcutpro-1.0.827/AlcorCutPro-1.0.827-OLD-32bit-phones.apk",
+  "notes": "- **First-time setup works again**: the AI models and soundtracks, the updates and the privacy page now come from the public DroneDirector/Updates-for-Programs repo (they failed with \"HTTP 404\" / \"answered 403\" after the source repo became private).\n- **Two versions, same app**: the version installed from an .apk now updates itself from DroneDirector/Updates-for-Programs (found at once through GitHub's API); a Google Play version (.aab) is built alongside it, which gets its updates only from Google Play (a download bar and \"Restart to update\", or Google Play's \"Update now\" screen for important updates). In the Google Play version, gear \u2192 Updates asks Google Play."
+}
