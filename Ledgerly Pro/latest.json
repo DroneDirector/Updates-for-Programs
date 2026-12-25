@@ -1,37 +1,37 @@
 {
   "phone": {
-    "version": "1.0.73",
-    "code": 73,
-    "title": "Ledgerly Pro 1.0.73",
-    "notes": "- \"Where the numbers come from\": fold out a list of the invoices, credit notes and expenses behind every number — on each VAT quarter, the tax return, Reports (VAT and profit & loss), Expenses and each customer's \"Earned in total\". Tap a line to open it; long lists can be opened on a separate page.",
-    "file": "Ledgerly-1.0.73.apk",
+    "version": "1.0.76",
+    "code": 76,
+    "title": "Ledgerly Pro 1.0.76",
+    "notes": "",
+    "file": "Ledgerly-1.0.76.apk",
     "size": 11565039,
-    "sha256": "5590123644178d3a230d4d782d86ba003eac4622e54bcc40b62f86b51ffc9473",
+    "sha256": "c0d8ec73f7a0930f1e1fc196903b57826d807cefcb52dd603cd9a415839206c1",
     "deltas": [
       {
-        "from": 60,
-        "file": "Ledgerly-1.0.60-to-1.0.73.delta",
-        "size": 9071296
-      },
-      {
         "from": 64,
-        "file": "Ledgerly-1.0.64-to-1.0.73.delta",
-        "size": 9070449
+        "file": "Ledgerly-1.0.64-to-1.0.76.delta",
+        "size": 9075521
       },
       {
         "from": 71,
-        "file": "Ledgerly-1.0.71-to-1.0.73.delta",
-        "size": 4121807
+        "file": "Ledgerly-1.0.71-to-1.0.76.delta",
+        "size": 4120916
+      },
+      {
+        "from": 73,
+        "file": "Ledgerly-1.0.73-to-1.0.76.delta",
+        "size": 4113240
       }
     ]
   },
   "pc": {
-    "version": "1.0.64",
-    "code": 64,
-    "title": "Ledgerly Pro for Windows 1.0.64",
-    "notes": "- \"Where the numbers come from\": fold out a list of the invoices, credit notes and expenses behind every number — on each VAT quarter, the tax return, Reports (VAT and profit & loss), Expenses and each customer's \"Earned in total\". Tap a line to open it; long lists can be opened on a separate page.",
-    "file": "Ledgerly-PC-1.0.64.msi",
-    "size": 69187753,
-    "sha256": "bbc97c47ffc9f2ff623a5b229e71a51a956ec03f4013cd8e3de849b545e47f8a"
+    "version": "1.0.67",
+    "code": 67,
+    "title": "Ledgerly Pro for Windows 1.0.67",
+    "notes": "",
+    "file": "Ledgerly-PC-1.0.67.msi",
+    "size": 69191848,
+    "sha256": "659476a50dd00fd598d7a0c956482a635a077aac6ede9468ff155450966f1d93"
   }
 }

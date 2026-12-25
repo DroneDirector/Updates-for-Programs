@@ -1,6 +1,8 @@
 # Ledgerly Pro changelog
 
 ## Unreleased
+- Back button in the green header on every page you've come to from another page — it takes you back to where you were.
+- The close button (power), search and sync now sit in the green header on every page, not only on Home.
 - "Where the numbers come from": fold out a list of the invoices, credit notes and expenses behind every number — on each VAT quarter, the tax return, Reports (VAT and profit & loss), Expenses and each customer's "Earned in total". Tap a line to open it; long lists can be opened on a separate page.
 
 ## 1.0.71 (PC 1.0.62) — 15 December 2026
