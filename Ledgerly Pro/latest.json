@@ -1,27 +1,27 @@
 {
   "phone": {
-    "version": "1.0.97",
-    "code": 97,
-    "title": "Ledgerly Pro 1.0.97",
+    "version": "1.0.100",
+    "code": 100,
+    "title": "Ledgerly Pro 1.0.100",
     "notes": "",
-    "file": "Ledgerly-1.0.97.apk",
-    "size": 20305943,
-    "sha256": "50302864d2d0e249c0fa2bdf9a23201cf575cf548acb28676897b79654ca1c0d",
+    "file": "Ledgerly-1.0.100.apk",
+    "size": 20306998,
+    "sha256": "21579bc2d6fd94be3453108dd9b4012a760e300999906fa75fe52039b61b4de2",
     "deltas": [
       {
-        "from": 87,
-        "file": "Ledgerly-1.0.87-to-1.0.97.delta",
-        "size": 13830028
-      },
-      {
         "from": 89,
-        "file": "Ledgerly-1.0.89-to-1.0.97.delta",
-        "size": 13827235
+        "file": "Ledgerly-1.0.89-to-1.0.100.delta",
+        "size": 13831942
       },
       {
         "from": 91,
-        "file": "Ledgerly-1.0.91-to-1.0.97.delta",
-        "size": 13830313
+        "file": "Ledgerly-1.0.91-to-1.0.100.delta",
+        "size": 13822005
+      },
+      {
+        "from": 97,
+        "file": "Ledgerly-1.0.97-to-1.0.100.delta",
+        "size": 7214071
       }
     ]
   },

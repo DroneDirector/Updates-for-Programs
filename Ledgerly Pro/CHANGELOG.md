@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-## 1.0.97 (PC 1.0.90) — 26 December 2026
+## 1.0.100 (PC 1.0.90) — 26 December 2026
 - Receipts: only the real total is read now (the "Total" line) — never years, dates, quantities or the subtotal. Fixes totals like "2026".
 - Receipts and PDFs in many languages: English, the Nordic languages, German, French, Spanish, Italian, Portuguese, Dutch, Polish, Czech, Finnish, Estonian, Turkish, Russian, Greek, Japanese, Chinese, Korean and Hindi — total, VAT, date and currency.
 
