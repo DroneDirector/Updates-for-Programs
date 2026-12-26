@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 1.0.97 (PC 1.0.90) — 26 December 2026
+- Receipts: only the real total is read now (the "Total" line) — never years, dates, quantities or the subtotal. Fixes totals like "2026".
+- Receipts and PDFs in many languages: English, the Nordic languages, German, French, Spanish, Italian, Portuguese, Dutch, Polish, Czech, Finnish, Estonian, Turkish, Russian, Greek, Japanese, Chinese, Korean and Hindi — total, VAT, date and currency.
+
 ## 1.0.97 (PC 1.0.88) — 26 December 2026
 - Receipts: the app now reads the numbers straight from PDF files (supplier, date, total, VAT and currency), also on PC. Scanned PDFs and photos are read with text recognition (OCR) — on the phone with on-device reading, and on PC with Windows' built-in text recognition. English dates like "November 25, 2026" are understood.
 - Pick several receipts at once and choose "One expense per file" — each file becomes its own expense with its numbers filled in.

@@ -26,12 +26,12 @@
     ]
   },
   "pc": {
-    "version": "1.0.88",
-    "code": 88,
-    "title": "Ledgerly Pro for Windows 1.0.88",
+    "version": "1.0.90",
+    "code": 90,
+    "title": "Ledgerly Pro for Windows 1.0.90",
     "notes": "",
-    "file": "Ledgerly-PC-1.0.88.msi",
-    "size": 69900452,
-    "sha256": "7500db7c0de14ba860c3dfb4da02e7c643e02e5c4c06381a105e61df6a765956"
+    "file": "Ledgerly-PC-1.0.90.msi",
+    "size": 69908649,
+    "sha256": "3dd429536625b6d737e250820a4a344b094d36e38f4e49dac350540be92114c2"
   }
 }
