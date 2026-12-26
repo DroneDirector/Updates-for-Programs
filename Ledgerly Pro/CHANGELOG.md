@@ -1,6 +1,10 @@
 # Ledgerly Pro changelog
 
 ## Unreleased
+- Expenses and bills: attach PDF files as receipts (every page is kept), and pick several photos or files at once.
+- Invoices, quotes and sales receipts: add several photos or PDFs as attachments at once.
+
+## 1.0.89 (PC 1.0.80) — 25 December 2026
 - One side menu: the blue menu is now hidden by default — press ☰ to slide it out. It has every part of the app (everything from the old grey menu), and the grey menu is gone.
 - Shorter name in the side menu: "Cash flow" instead of "Cash-flow forecast", so the menu isn't so wide.
 
