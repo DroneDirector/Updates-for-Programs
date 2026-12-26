@@ -1,6 +1,7 @@
 # Ledgerly Pro changelog
 
 ## Unreleased
+- Several receipts on one expense: every attached PDF and picture is read and their totals are added up (each in its own currency, converted with the rate on its own date). "Read details from receipt" also adds up all receipts on older expenses.
 
 ## 1.0.100 (PC 1.0.90) — 26 December 2026
 - Receipts: only the real total is read now (the "Total" line) — never years, dates, quantities or the subtotal. Fixes totals like "2026".

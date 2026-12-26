@@ -3,7 +3,7 @@
     "version": "1.0.100",
     "code": 100,
     "title": "Ledgerly Pro 1.0.100",
-    "notes": "",
+    "notes": "- Receipts: only the real total is read now (the \"Total\" line) — never years, dates, quantities or the subtotal. Fixes totals like \"2026\".\n- Receipts and PDFs in many languages: English, the Nordic languages, German, French, Spanish, Italian, Portuguese, Dutch, Polish, Czech, Finnish, Estonian, Turkish, Russian, Greek, Japanese, Chinese, Korean and Hindi — total, VAT, date and currency.",
     "file": "Ledgerly-1.0.100.apk",
     "size": 20306998,
     "sha256": "21579bc2d6fd94be3453108dd9b4012a760e300999906fa75fe52039b61b4de2",
@@ -29,7 +29,7 @@
     "version": "1.0.90",
     "code": 90,
     "title": "Ledgerly Pro for Windows 1.0.90",
-    "notes": "",
+    "notes": "- Receipts: only the real total is read now (the \"Total\" line) — never years, dates, quantities or the subtotal. Fixes totals like \"2026\".\n- Receipts and PDFs in many languages: English, the Nordic languages, German, French, Spanish, Italian, Portuguese, Dutch, Polish, Czech, Finnish, Estonian, Turkish, Russian, Greek, Japanese, Chinese, Korean and Hindi — total, VAT, date and currency.",
     "file": "Ledgerly-PC-1.0.90.msi",
     "size": 69908649,
     "sha256": "3dd429536625b6d737e250820a4a344b094d36e38f4e49dac350540be92114c2"
