@@ -1,6 +1,14 @@
 # Ledgerly Pro changelog
 
 ## Unreleased
+
+## 1.0.97 (PC 1.0.88) — 26 December 2026
+- Receipts: the app now reads the numbers straight from PDF files (supplier, date, total, VAT and currency), also on PC. Scanned PDFs and photos are read with text recognition (OCR) — on the phone with on-device reading, and on PC with Windows' built-in text recognition. English dates like "November 25, 2026" are understood.
+- Pick several receipts at once and choose "One expense per file" — each file becomes its own expense with its numbers filled in.
+- Expenses in other currencies: pick USD, EUR, GBP and more; the amount is converted with the rate on the receipt date and both amounts are shown — the local amount (DKK) in lists and at the top, with the original currency under it. Invoices in another currency also show their DKK value.
+- Statistics: new "Money by currency" card — money received and spent in each currency, kept in its own currency, with a switch to see it all in DKK. Works on old expenses too — open one, pick its currency or press "Read the numbers from the receipt again".
+
+## 1.0.91 (PC 1.0.82) — 26 December 2026
 - Expenses and bills: attach PDF files as receipts (every page is kept), and pick several photos or files at once.
 - Invoices, quotes and sales receipts: add several photos or PDFs as attachments at once.
 
