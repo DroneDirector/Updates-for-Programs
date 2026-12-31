@@ -2,6 +2,38 @@
 
 ## Unreleased
 
+## 1.0.150 (2026-12-31)
+- **Updates from your Synology**: at home, the app also checks the Synology (Gitea) for new versions, so a version built and published there is offered even before it reaches GitHub.
+- Phone access: pairing now runs as a background job, so the app can no longer freeze while pairing.
+- Error reports: "couldn't connect from away" is sent at most once an hour per PC (it flooded the reports while a PC was simply off).
+- Remote screen: smooth video gets one more try before switching to pictures.
+- Updates: when the installed version is newer than the newest published one, the app now says so instead of only showing the older published number.
+- **Fixed alert spam**: the PC sent its alerts empty (no time, no text), so the phone showed the same blank "PC: alert" again and again. The PC now sends them properly, and the phone never shows an empty alert, shows each alert only once, doesn't repeat the same text within 30 minutes, shows at most 3 per check (the rest as one "N more alerts"), and replaces instead of stacking.
+- Every notification has **Turn off …** (that kind) and **Pause all 8 h** buttons. Turning a kind or everything off in Settings → Notifications also removes the ones already showing.
+- The notification switches now also cover the background alert check that ran before.
+- **Phone access on tablets**: fixed "Turn on Wireless debugging first" after a successful pairing on devices that don't announce Wireless debugging to apps (seen on a Galaxy Tab A11+). Start now also tries the port used last time and searches the device's own ports for Wireless debugging. As a last resort the port can be typed in (Phone access → Port).
+- **Back to top** button in the lower right corner of the process lists (PC and this phone/tablet), shown once you scroll down.
+- **Notification control** (Settings → Notifications): one switch turns every notification from the app off; pause all for 1 hour, 8 hours or until 08:00; and a switch per kind: PC online/offline, PC alerts, finished work, notifications from the PC, new device paired, morning report and planned wake-ups.
+- Each kind now has its own Android channel, so sound, vibration and pop-up can be set per kind ("Sound, vibration, pop-up…").
+- Shortcuts to hide the always-on background notes (watching, walk-away lock) in Android's settings.
+- Long notification texts can now be expanded.
+- Alerts can be turned off on their own while other notifications keep coming ("All but alerts" button), and **Quiet** keeps notifications in the list without sound, vibration or pop-up.
+- The PC / This phone switch now shows each full name as separate buttons; when they don't fit, the row slides sideways with fading edges and moving arrows. Long PC names in the title bar slide so the whole name can be read.
+- **Remote screen zoom tool**: the + and − buttons are now one Zoom button. While it's on, pinch and drag to zoom and move freely — touches don't reach the PC. Turn it off and the zoom stays, so you can click in the zoomed view. A **Reset zoom** button in the middle at the bottom returns to the normal size.
+- **This phone/tablet on the home screen**: always shown next to your PCs, also before any PC is added. Tap it to see its processes and memory without connecting to a PC. Hide it from its ⋮ menu; "Add this tablet" brings it back.
+- **Pause process tracking** to save battery: the pause button next to the PC / This tablet switch, the device card's menu, or Settings → Task manager. Stops reading processes on both the PC and this device; turn it back on and it continues at once, no new pairing. Home screen checks slow down to once a minute while paused.
+- **Phone access, built in** (Settings → Phone access, or the card in Processes → This tablet): gives Relay Vault Pro developer-level rights on your phone or tablet, without Shizuku or any other app. Start it:
+  - **via Wireless debugging**: tap Pairing, type the code from Settings into the notification (you can stay in Settings), then Start. After a restart only Start is needed;
+  - **from your PC**: with the phone on USB debugging or adb over Wi-Fi, "Start from my PC" lets the Relay Vault Pro app on the PC start it (needs Android's adb tool on the PC). "View command" shows the command to run yourself;
+  - **with root**: Start, and optionally start on boot.
+- With Phone access, **This tablet** in Processes shows every process with live CPU and real memory use, and End task works for any app.
+- The Shizuku library is gone from the app.
+- **Processes on this tablet or phone**: the Processes tab has a switch between your PC and this device. Opening the remote screen switches it back to the PC by itself.
+  - Without Phone access: after allowing Usage access, the apps that are open, running in the background or used today, with time used. Stop ends background apps.
+  - **Biggest memory users**: which apps take the memory, all their processes added up, with a bar for each.
+  - **End background apps** in one tap, plus the device's memory, battery (with temperature) and storage at the top. Tap an app for its size (app, data, cache), Open, App info and End task.
+- The Windows app is updated together with the phone app: it has the alert fix, "Start from my PC" for Phone access, and the walk-away changes.
+
 ## 1.0.141 (2026-12-25)
 - Fixed: the PC's sound on the remote screen could stay silent:
   - after you switched the PC to other speakers, a headset or a TV (the sound now follows to the new output, also when a Bluetooth headset turns off);
