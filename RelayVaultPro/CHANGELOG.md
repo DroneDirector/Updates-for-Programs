@@ -1,6 +1,16 @@
 # Relay Vault Pro – changelog
 
-## Unreleased
+## 1.0.154 (2026-12-31)
+- **Task manager on this phone/tablet, two new switches**:
+  - **Show system processes**: turn it off and everything that belongs to Android itself disappears from the list and from "Biggest memory users".
+  - **Only apps I can uninstall to free memory**: shows only apps that use a lot of memory and can go: the ones you installed yourself and a few preinstalled ones that are safe to remove. Biggest first. Your keyboard, home screen, phone, messages, browser, accessibility and device admin apps are left out. Turn it off for the whole list. Exact memory per app needs Phone access.
+- **Uninstall from the task manager**: tap any app you installed yourself to uninstall it. With Phone access, a fixed list of preinstalled apps that nothing depends on (such as Facebook, Netflix or Samsung TV Plus) can be uninstalled too. Everything else that came with the device gets no Uninstall button.
+- **Lock task manager** (Settings → Security, off by default): asks for your PIN, pattern or fingerprint every time you open the processes of a PC or of this phone/tablet.
+- **Tools shortcut on the home screen**: every PC that is online has a Tools button that opens its tools directly. Protected tools still ask for your lock.
+- The process list on this phone/tablet is no longer cut off at 400 processes.
+
+## 1.0.153 (2026-12-31)
+- No new features. This version only checks that updates from the home Synology work.
 
 ## 1.0.150 (2026-12-31)
 - **Updates from your Synology**: at home, the app also checks the Synology (Gitea) for new versions, so a version built and published there is offered even before it reaches GitHub.
