@@ -1,5 +1,9 @@
 # Relay Vault Pro – changelog
 
+## 1.0.155 (2026-12-31)
+- **Touchpad shortcut on the home screen**: every PC that is online has a Touchpad button next to Tools. It opens Mouse & keyboard from the tools, so you can control the PC's mouse right away.
+- **PC mouse widget** for the phone's home screen: buttons to move the pointer, click, double-click, right-click, middle-click and scroll, with three step sizes, plus a button that opens the full touchpad. Add it from Tools → Widgets or by holding the home screen. When App lock is on, the widget opens the app and asks for your lock first.
+
 ## 1.0.154 (2026-12-31)
 - **Task manager on this phone/tablet, two new switches**:
   - **Show system processes**: turn it off and everything that belongs to Android itself disappears from the list and from "Biggest memory users".
