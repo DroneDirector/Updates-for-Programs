@@ -1,8 +1,8 @@
 {
   "app": "Relay Vault Pro",
-  "version": "1.0.154",
+  "version": "1.0.155",
   "date": "2026-12-31",
-  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/relayvault-1.0.154/RelayVaultPro-1.0.154.apk",
-  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/relayvault-1.0.154/RelayVaultPro-Setup-1.0.154.exe",
-  "notes": "- **Task manager on this phone/tablet, two new switches**:\n  - **Show system processes**: turn it off and everything that belongs to Android itself disappears from the list and from \"Biggest memory users\".\n  - **Only apps I can uninstall to free memory**: shows only apps that use a lot of memory and can go: the ones you installed yourself and a few preinstalled ones that are safe to remove. Biggest first. Your keyboard, home screen, phone, messages, browser, accessibility and device admin apps are left out. Turn it off for the whole list. Exact memory per app needs Phone access.\n- **Uninstall from the task manager**: tap any app you installed yourself to uninstall it. With Phone access, a fixed list of preinstalled apps that nothing depends on (such as Facebook, Netflix or Samsung TV Plus) can be uninstalled too. Everything else that came with the device gets no Uninstall button.\n- **Lock task manager** (Settings \u2192 Security, off by default): asks for your PIN, pattern or fingerprint every time you open the processes of a PC or of this phone/tablet.\n- **Tools shortcut on the home screen**: every PC that is online has a Tools button that opens its tools directly. Protected tools still ask for your lock.\n- The process list on this phone/tablet is no longer cut off at 400 processes."
+  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/relayvault-1.0.155/RelayVaultPro-1.0.155.apk",
+  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/relayvault-1.0.155/RelayVaultPro-Setup-1.0.155.exe",
+  "notes": "- **Touchpad shortcut on the home screen**: every PC that is online has a Touchpad button next to Tools. It opens Mouse & keyboard from the tools, so you can control the PC's mouse right away.\n- **PC mouse widget** for the phone's home screen: buttons to move the pointer, click, double-click, right-click, middle-click and scroll, with three step sizes, plus a button that opens the full touchpad. Add it from Tools \u2192 Widgets or by holding the home screen. When App lock is on, the widget opens the app and asks for your lock first."
 }
