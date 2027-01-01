@@ -1,5 +1,14 @@
 # Relay Vault Pro – changelog
 
+## 1.0.157 (2027-01-01)
+- **Director mode when you record the remote screen**: all of the app's buttons, bars and scroll wheels hide, and only a small control stays in the top right corner with **Pause**, **Continue** and **Stop**. Pauses are left out of the video. Stop saves the recording and brings everything back. The control is never in the video.
+- **Steady recording quality** (new, and the default): when you press record, the app tests your Wi-Fi for about a second and picks the highest quality it can carry without glitches, up to 150 Mbit/s. The other qualities and Custom are still there.
+- **No skipped pictures while recording**: if the Wi-Fi is slow for a moment, the PC keeps the video in memory and sends it a little later. The picture you watch may lag for a moment, but the recording stays complete. The control tells you if the Wi-Fi is behind or if anything was lost.
+- **Fewer blocky moments**: recordings use a better encoder setting with more room for fast scenes. The video is saved on the phone or tablet exactly as it arrives.
+- A recording carries on by itself after a short connection loss, and it is stopped and saved in good time when the storage is almost full.
+- **The scroll wheels hide with the toolbar**, also when you are not recording.
+- Needs this version on both the PC and the phone/tablet. With an older PC app the recording control works, but not the Wi-Fi test and the steadier video.
+
 ## 1.0.156 (2027-01-01)
 - **2nd monitor has a menu now**, with the same choices as Windows: PC screen only, Duplicate, Extend and Second screen only.
 - **Duplicate in the tablet's shape**, also on an ultra-wide monitor:
