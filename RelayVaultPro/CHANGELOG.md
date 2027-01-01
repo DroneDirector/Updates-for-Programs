@@ -1,5 +1,14 @@
 # Relay Vault Pro – changelog
 
+## 1.0.156 (2027-01-01)
+- **2nd monitor has a menu now**, with the same choices as Windows: PC screen only, Duplicate, Extend and Second screen only.
+- **Duplicate in the tablet's shape**, also on an ultra-wide monitor:
+  - **Window in front** or **Choose a window**: the window (a browser, File Explorer, a game in a window) is resized to the tablet's proportions and only that window is shown. Screenshots contain just that window. Turn the tablet and it is resized again.
+  - **Whole screen in tablet shape**: gives the PC's monitor a resolution in the tablet's proportions, for full-screen games.
+- **Second screen only**: the PC's own monitor turns off and everything moves to the tablet.
+- Window sizes, resolution and monitors go back to how they were when you choose PC screen only, leave the remote screen, lose the connection or close the PC app. After a lost connection the app asks for your choice again.
+- Needs this version on both the PC and the phone/tablet. With an older PC app only Extend is available.
+
 ## 1.0.155 (2026-12-31)
 - **Touchpad shortcut on the home screen**: every PC that is online has a Touchpad button next to Tools. It opens Mouse & keyboard from the tools, so you can control the PC's mouse right away.
 - **PC mouse widget** for the phone's home screen: buttons to move the pointer, click, double-click, right-click, middle-click and scroll, with three step sizes, plus a button that opens the full touchpad. Add it from Tools → Widgets or by holding the home screen. When App lock is on, the widget opens the app and asks for your lock first.
