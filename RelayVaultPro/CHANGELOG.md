@@ -1,6 +1,16 @@
 # Relay Vault Pro – changelog
 
-## Unreleased
+## 1.0.160 (2027-01-01)
+- **Hidden devices in Settings**: if you hid this phone or tablet from the first screen, it's listed there and **Show again** brings it back. Nothing is unpaired when you hide it, and the button at the bottom of the first screen is now called **Show this phone again**.
+- **Hide any tool**, Claude and Codex included. You bring it back in **Choose tools**, and it keeps its lock, favourite star and place.
+- **The same menu on every gear**: Add to favourites, Move, Add to home screen, Hide and Add lock, plus the tool's own shortcuts.
+- **Hold a tool to move it**: drag it where you want it, or choose **Move** in its gear. Holding no longer locks a tool; locks are added and removed in the gear only. **Back to the usual order** is in Choose tools.
+- **Add to home screen**: open a tool straight from your phone's home screen. If the tool is locked, it still asks for your PIN, pattern or fingerprint.
+- **Undo**: after hiding a tool or a device you can take it back right away.
+- **Choose your alerts**: Settings → Notifications → PC alerts has a drop-down with a switch for each kind: processor too hot, graphics card too hot, disk nearly full, disk problem, a program crashed, and other alerts.
+- Alerts no longer repeat because a number changed: "CPU is hot: 91 °C" and "92 °C" count as the same alert for 30 minutes.
+- **Settings backup** now restarts the app fully after a restore, so restored settings, tool order, locks and favourites show right away.
+- Remote screen: several causes that could leave smooth video black are fixed, and a video problem on the device is now written to the app's log.
 
 ## 1.0.159 (2027-01-01)
 - **Feature level starts at Normal** until you choose one yourself. The app remembers your choice, and if you already picked a level you keep it.
