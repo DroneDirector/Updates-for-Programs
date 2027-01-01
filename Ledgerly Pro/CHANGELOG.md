@@ -1,6 +1,10 @@
 # Ledgerly Pro changelog
 
 ## Unreleased
+
+## 1.0.104 (PC 1.0.92) — 1 January 2027
+- Attaching a receipt no longer replaces an amount or supplier you entered yourself. Use "Read the numbers from the receipt again" to take the numbers from the receipts.
+- A receipt in another currency is no longer counted as your own currency when the exchange rate can't be fetched: the amount stays empty and the app says so.
 - Several receipts on one expense: every attached PDF and picture is read and their totals are added up (each in its own currency, converted with the rate on its own date). "Read details from receipt" also adds up all receipts on older expenses.
 
 ## 1.0.100 (PC 1.0.90) — 26 December 2026

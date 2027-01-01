@@ -1,37 +1,37 @@
 {
   "phone": {
-    "version": "1.0.100",
-    "code": 100,
-    "title": "Ledgerly Pro 1.0.100",
-    "notes": "- Receipts: only the real total is read now (the \"Total\" line) — never years, dates, quantities or the subtotal. Fixes totals like \"2026\".\n- Receipts and PDFs in many languages: English, the Nordic languages, German, French, Spanish, Italian, Portuguese, Dutch, Polish, Czech, Finnish, Estonian, Turkish, Russian, Greek, Japanese, Chinese, Korean and Hindi — total, VAT, date and currency.",
-    "file": "Ledgerly-1.0.100.apk",
+    "version": "1.0.104",
+    "code": 104,
+    "title": "Ledgerly Pro 1.0.104",
+    "notes": "- Attaching a receipt no longer replaces an amount or supplier you entered yourself. Use \"Read the numbers from the receipt again\" to take the numbers from the receipts.\n- A receipt in another currency is no longer counted as your own currency when the exchange rate can't be fetched: the amount stays empty and the app says so.\n- Several receipts on one expense: every attached PDF and picture is read and their totals are added up (each in its own currency, converted with the rate on its own date). \"Read details from receipt\" also adds up all receipts on older expenses.",
+    "file": "Ledgerly-1.0.104.apk",
     "size": 20306998,
-    "sha256": "21579bc2d6fd94be3453108dd9b4012a760e300999906fa75fe52039b61b4de2",
+    "sha256": "db6eca02422445d4ecb03a3f62a5cb7bb02ba328a1750377aedb292cfa2c1ba6",
     "deltas": [
       {
-        "from": 89,
-        "file": "Ledgerly-1.0.89-to-1.0.100.delta",
-        "size": 13831942
+        "from": 100,
+        "file": "Ledgerly-1.0.100-to-1.0.104.delta",
+        "size": 4313511
       },
       {
         "from": 91,
-        "file": "Ledgerly-1.0.91-to-1.0.100.delta",
-        "size": 13822005
+        "file": "Ledgerly-1.0.91-to-1.0.104.delta",
+        "size": 13812087
       },
       {
         "from": 97,
-        "file": "Ledgerly-1.0.97-to-1.0.100.delta",
-        "size": 7214071
+        "file": "Ledgerly-1.0.97-to-1.0.104.delta",
+        "size": 7221557
       }
     ]
   },
   "pc": {
-    "version": "1.0.90",
-    "code": 90,
-    "title": "Ledgerly Pro for Windows 1.0.90",
-    "notes": "- Receipts: only the real total is read now (the \"Total\" line) — never years, dates, quantities or the subtotal. Fixes totals like \"2026\".\n- Receipts and PDFs in many languages: English, the Nordic languages, German, French, Spanish, Italian, Portuguese, Dutch, Polish, Czech, Finnish, Estonian, Turkish, Russian, Greek, Japanese, Chinese, Korean and Hindi — total, VAT, date and currency.",
-    "file": "Ledgerly-PC-1.0.90.msi",
-    "size": 69908649,
-    "sha256": "3dd429536625b6d737e250820a4a344b094d36e38f4e49dac350540be92114c2"
+    "version": "1.0.92",
+    "code": 92,
+    "title": "Ledgerly Pro for Windows 1.0.92",
+    "notes": "- Attaching a receipt no longer replaces an amount or supplier you entered yourself. Use \"Read the numbers from the receipt again\" to take the numbers from the receipts.\n- A receipt in another currency is no longer counted as your own currency when the exchange rate can't be fetched: the amount stays empty and the app says so.\n- Several receipts on one expense: every attached PDF and picture is read and their totals are added up (each in its own currency, converted with the rate on its own date). \"Read details from receipt\" also adds up all receipts on older expenses.",
+    "file": "Ledgerly-PC-1.0.92.msi",
+    "size": 69916840,
+    "sha256": "ecdfc928d891ce357fb2b86f2041b8c4918dcf91da127d15712cb4c7b19d4377"
   }
 }
