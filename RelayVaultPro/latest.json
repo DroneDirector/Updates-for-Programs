@@ -1,8 +1,8 @@
 {
   "app": "Relay Vault Pro",
-  "version": "1.0.157",
+  "version": "1.0.158",
   "date": "2027-01-01",
-  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/relayvault-1.0.157/RelayVaultPro-1.0.157.apk",
-  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/relayvault-1.0.157/RelayVaultPro-Setup-1.0.157.exe",
-  "notes": "- **Director mode when you record the remote screen**: all of the app's buttons, bars and scroll wheels hide, and only a small control stays in the top right corner with **Pause**, **Continue** and **Stop**. Pauses are left out of the video. Stop saves the recording and brings everything back. The control is never in the video.\n- **Steady recording quality** (new, and the default): when you press record, the app tests your Wi-Fi for about a second and picks the highest quality it can carry without glitches, up to 150 Mbit/s. The other qualities and Custom are still there.\n- **No skipped pictures while recording**: if the Wi-Fi is slow for a moment, the PC keeps the video in memory and sends it a little later. The picture you watch may lag for a moment, but the recording stays complete. The control tells you if the Wi-Fi is behind or if anything was lost.\n- **Fewer blocky moments**: recordings use a better encoder setting with more room for fast scenes. The video is saved on the phone or tablet exactly as it arrives.\n- A recording carries on by itself after a short connection loss, and it is stopped and saved in good time when the storage is almost full.\n- **The scroll wheels hide with the toolbar**, also when you are not recording.\n- Needs this version on both the PC and the phone/tablet. With an older PC app the recording control works, but not the Wi-Fi test and the steadier video."
+  "apk": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/relayvault-1.0.158/RelayVaultPro-1.0.158.apk",
+  "setup": "https://github.com/DroneDirector/Updates-for-Programs/releases/download/relayvault-1.0.158/RelayVaultPro-Setup-1.0.158.exe",
+  "notes": "- **Hide scroll button on the remote screen**: the Scroll button in the toolbar is now called **Hide scroll**. It hides both scroll wheels, the one on the right edge and the one at the bottom. Tap it again (**Show scroll**) to bring them back. The app remembers your choice.\n- The button is there in every control mode. It replaces the old one-finger scroll mode; scrolling with two fingers works as before."
 }

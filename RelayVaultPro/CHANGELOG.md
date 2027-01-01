@@ -1,5 +1,9 @@
 # Relay Vault Pro – changelog
 
+## 1.0.158 (2027-01-01)
+- **Hide scroll button on the remote screen**: the Scroll button in the toolbar is now called **Hide scroll**. It hides both scroll wheels, the one on the right edge and the one at the bottom. Tap it again (**Show scroll**) to bring them back. The app remembers your choice.
+- The button is there in every control mode. It replaces the old one-finger scroll mode; scrolling with two fingers works as before.
+
 ## 1.0.157 (2027-01-01)
 - **Director mode when you record the remote screen**: all of the app's buttons, bars and scroll wheels hide, and only a small control stays in the top right corner with **Pause**, **Continue** and **Stop**. Pauses are left out of the video. Stop saves the recording and brings everything back. The control is never in the video.
 - **Steady recording quality** (new, and the default): when you press record, the app tests your Wi-Fi for about a second and picks the highest quality it can carry without glitches, up to 150 Mbit/s. The other qualities and Custom are still there.
