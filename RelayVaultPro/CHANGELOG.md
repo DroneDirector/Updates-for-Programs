@@ -1,5 +1,22 @@
 # Relay Vault Pro – changelog
 
+## Unreleased
+
+## 1.0.159 (2027-01-01)
+- **Feature level starts at Normal** until you choose one yourself. The app remembers your choice, and if you already picked a level you keep it.
+- **Silent means silent**: when the phone is on silent or vibrate, the app makes no sound, even if Interface sounds are on. That covers taps, switches, spoken answers, and videos and music opened from the PC. The one exception is the PC's sound on the remote screen, while the Sound (speaker) button is on.
+- The taglines under Basic and Normal have capital letters on every word, like High.
+- **Lock any tool yourself**: hold a tool in Tools, or tap its new gear and choose **Add lock**. The app asks if you're sure, and from then on the tool needs your PIN, pattern or fingerprint each time you open it. Hold it again, or use **Remove lock**, to take the lock off.
+- **A gear on every tool**: it opens shortcuts for that tool, such as Lock the PC, Play / pause, the matching Windows settings or a related tool. You can also add the tool to your favourites or hide it there.
+- **Search on the Tools page**: type a word to find any tool, also hidden ones.
+- **The phone's Back button goes back one step**: from a tool to Tools, and in File Explorer up one folder.
+- **The app remembers where you were**: Tools stays at the same spot when you close a tool, and leaving the remote screen brings you back to the tool you had open.
+- **Hide on the remote screen hides everything**, including the keys bar and the Left Click and Right Click buttons.
+- **Leaving the remote screen during a recording asks first.** What you recorded up to then is saved.
+- **Sharing with more than one PC**: the app asks which PC the files or link should go to.
+- **Clearer messages when something goes wrong**, in plain words. A failed action no longer shows "Done".
+- **The Vibration switch now works everywhere**, including the panic button and Mouse & keyboard.
+
 ## 1.0.158 (2027-01-01)
 - **Hide scroll button on the remote screen**: the Scroll button in the toolbar is now called **Hide scroll**. It hides both scroll wheels, the one on the right edge and the one at the bottom. Tap it again (**Show scroll**) to bring them back. The app remembers your choice.
 - The button is there in every control mode. It replaces the old one-finger scroll mode; scrolling with two fingers works as before.
