@@ -1,5 +1,12 @@
 # Relay Vault Pro – changelog
 
+## 1.0.161 (2027-01-01)
+- **Back returns to where you came from**, everywhere in the app. Go from Tools to Performance, and Back takes you to Tools again, with the same tool open and the list at the same spot. It leaves the PC only when there is nowhere left to go back to.
+- The arrow at the top and the phone's own Back now always do the same thing.
+- **Home button**: next to the Back arrow on every screen, it goes straight to the start screen. On the remote screen it's in the toolbar, and it asks first if you're recording.
+- **Folders**: in File Explorer, Files and Storage, Back returns to the folder you came from. The Up button still goes one folder up.
+- Opening the remote screen with your voice no longer loses your place in the app.
+
 ## 1.0.160 (2027-01-01)
 - **Hidden devices in Settings**: if you hid this phone or tablet from the first screen, it's listed there and **Show again** brings it back. Nothing is unpaired when you hide it, and the button at the bottom of the first screen is now called **Show this phone again**.
 - **Hide any tool**, Claude and Codex included. You bring it back in **Choose tools**, and it keeps its lock, favourite star and place.
